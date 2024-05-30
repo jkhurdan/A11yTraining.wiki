@@ -434,3 +434,220 @@ Correct Example:
  It is okay to navigate from a heading level 4 to heading level 2 since the purpose is to re-establish that the next piece of content is separate from the content that proceeds it but has the same level of importance as the previous heading 2.
 
 As mentioned previously, skipping heading levels should be avoided. In the example above, we are able to move from a Heading 4 back to a Heading 2 because we are leaving a subsection and going back to a main section heading. However, going from a Heading 2 to a Heading 4 would be incorrect as we would be skipping over a Heading 3 in the middle. The example below shows an instance where heading levels are incorrect.
+
+# Links
+## Summary 
+*   Use meaningful link text (i.e NASA Artemis Report verses http://nasa.gov/documents/somesublink/random&HKher683462842/page.html )
+*   For printed materials, provide the name with the link in paranthesis, i.e Rutgers website (https://rutges.edu)
+*   Link text shold be descriptive, meaningful and concise
+*   Links should be visually apparanet to users (most cases they are underlined and/or a different color then the text surrounding it)
+*   If linking to an external site, indicate to users they are leaving the page
+*   If linking to a non-html resource, include the document type. For example, Accessibility Style Guide (PDF).
+*   If using an image as a link, provide an alt text on that image
+
+Links can connect users to additional information, documents, files, or other locations. Accessible links are important to ensure that all users have access to the same information and experience. Creating accessible links can be easy but there are some guidelines to keep in mind when using links in your content.
+
+## URLs as Links
+
+Providing full URLs in your content can cause some challenges for users. Since URLs can contain multiple letters, numbers, and characters, they often are not meaningful to someone reading them or using assistive technology. Even some screen readers will read off URLs character by character thus making the link meaningless. Using meaningful link text creates a better user experience for those with and without disabilities. Your link text alone should provide information to the user of the link destination.
+
+* Incorrect: https://www.rutgers.edu/
+* Correct: Rutgers Website
+
+However, sometimes URLs might be necessary. For example, it you are providing a link in content that might likely be used in print, a full URL would be appropriate for someone to access the link. If this is the case, descriptive link text should be provided followed by the URL in parentheses.
+
+Example: For more accessibility information, please visit Rutgers Office of IT Accessibility (accessibility.rutgers.edu).
+
+## Descriptive and Meaningful
+
+Links should be descriptive of the destination. Keyboard navigation and other assistive technologies allow users to navigate through a web page or other form of content solely through links. Because of this, it is essential that the links are descriptive and do not rely on context for link information. For example, if you are linking to an article then the link text should be the same as the title of the article. When a screen reader user reaches a link, it will notify them by saying "link" before the actual link text. Therefore, link phrases such as "click here", "link to", "info", etc. should be avoided because they do not add meaning and can become repetitive.
+
+## Concise
+
+There is no minimum or maximum character length for link text, however it is encouraged to keep your links concise without sacrificing meaning. Link text should consist of a few words or a phrase as lengthy link text can become frustrating for screen readers users who are not able to skim through long links. Link text should also closely match the title and main heading of the destination.
+
+## Appearance
+
+Links should be visually apparent to users. Links should be underlined and/or a different color than the text surrounding it. If these properties are not used, it can become difficult for a user to discern a link from the surrounding text and miss out on additional information or resources. Since it is common for links to be characterized using these properties, color and underline combinations should be avoided for all non-link contexts. Underlining or a different color are especially important to users on mobile devices where hover and focus features are not available.
+
+When using color with your link text, it is important to make sure that it meets color contrast standards. The minimum contrast ratio allowed between regular text and the color distinguished text is 3:1 for AA and 4.5:1 for AAA. For foreground to background the minimum requirement is at least 4.5:1. To reach a wider audience the AAA standard is 7:1 so we recommend going beyond the minimum 4.5:1 for the contrast ratio foreground to background and greater than 3:1 for differentiating colors.
+
+## Hover and Focus
+
+Often, websites will have indicators to denote that text is a link. This is shown when a user hovers over a link with their mouse or an outline is placed around link text for keyboard users. These indicators can appear as inverted colors, underline, or a combination of underline and an icon. These indicators are important features to help users understand which areas of the page are links rather than text. It is also important that these indicators meet color contrast standards. If hover and focus features are not available in the medium you are using, then it is recommended to use other visual cues as mentioned in the previous section.
+
+To ensure that the hover and focus features are accessible, it is important that these indicators are conveyed to keyboard users. If you are able to hover over a link with a mouse and experience a distinguishable change by an indicator that alerts you that the text is a link, then this action should also be conveyed upon the use of a keyboard.
+
+## Links to HTML Resources
+
+When linking externally as opposed to an internal hyperlink, it is important to notify the user that the link will be taking them to a page outside of the current website they are accessing. This can be accomplished through providing small indicators, such as an arrow icon, which will alert the user that they will be leaving the page. An indicator such as this will help assistive technology users better understand that they will be navigating to a new site with different features instead of navigating within the existing site. When linking to HTML resources through D2L, this feature is already included and no additional steps are required on the content creators end.
+Links to Non-HTML Resources
+
+When providing a link to a non-HTML resource such as a PDF, Word document, PowerPoint, etc., the link text should be reflective of this. If you are providing links to large file downloads, e.g., greater than 3MB, this information would be useful to include in the link text as well.
+Example: Quick Tips: Online Content Accessibility (PDF)
+
+## Images as Links
+
+If you need to use an image as a link the alternative text should perform the function of the link text. Following the same guidelines for descriptive link text, the alternative text should avoid the use of non-meaningful phrases (e.g., "link to") since the user will be notified that the image is a link. If the image conveys meaning also, it is important that the alternative text includes the content of the image as well as the destination of the link. 
+
+#  List
+## Summary
+
+* Whenever possible, use list instead of large blocks of text.
+* Format list as either bulleted list or numbered lists using your stlye editor.
+
+Lists can help content creators organize information into meaningful groupings and convey sequencing for processes and procedures. Lists can also help users make sense out of large walls of text as well as organize key concepts throughout content. However, when including lists within your content it is essential that lists are properly formatted and used within the proper contexts.
+
+## Formatting
+
+Using proper list structures within your content is essential to ensure that the meaning within lists is not lost when users interact with your content in various ways, such as with assistive technologies or different platforms. Because of this, it is important that lists are properly formatted as lists and not just visually presented as lists. If someone cannot visually interact with your content, then the meaning behind lists can potentially be lost due to improper formatting. When a screen reader user encounters a list, it can announce the presence or the list and tell the user how many items are in the list. However, if a list is not formatted as such then a user might not have the correct context for the information being presented.
+
+
+*   Michigan State University
+*   University of Minnesota
+*   Northwestern University
+*   Ohio State University
+*   University of Michigan
+
+If I were to put all Big10 Universities in my list, it could also be beneficial to list them in alphabetical order to help readers.
+
+When choosing a bulleted style to use, it is recommended to use standard bullet points and avoid the use of characters and symbols. It is also recommended to avoid relying on visual cues within a formatted list, such as checkmarks and empty boxes because this information is not always conveyed consistently across assistive technologies.
+
+## Ordered Lists
+
+
+Ordered lists, or numbered lists, should be used for items that are related and have a specific order to them, such as a sequence or process. For example, if I were listing out schools within the Big10 Conference based on student population, I would use an ordered list because the order is significant to the information being conveyed.
+
+1.  Ohio State University
+2.  University of Minnesota
+3.  Michigan State University
+4.  Rutgers University
+5.  University of Illinois
+
+If the sequence (e.g. largest first) of your ordered list is not assumed, then it would be important to include this in the text leading up to the list.
+
+Sometimes it is appropriate to use numbered lists even when sequence is not important. For example, if your text states "10 important list considerations" then, for the convenience of the reader, numbering your list of items will make it easy to see. However, for lists of 5 or less items the use of numbering can be less useful.
+
+## Nested Lists
+
+
+A nested list, or a list that occurs within another list, can be used in your content when necessary. The list above of Star Wars movies is an example of a nested list.
+
+
+# Tables 
+## Summary
+*   Do not use tables to create layouts on your page
+*   Avoid using tables, if the content can be created as a list
+*   Refer to the [W3C guide to Tables](https://www.w3.org/WAI/tutorials/tables/) for detailed instructions on how to make various types of acessible tables.
+*   It's better to break information into smaller simple tables than one large complex one.
+
+Tables, historically, have been very difficult for screen readers to access. Even a perfectly coded table, could present issues. As a such many screen reader have built in commands to allow the user greater control of how tables are read.  We highly recommend you read the <a href="https://www.w3.org/WAI/tutorials/tables/">W3C guide to Tables</a> for detailed instructions on how to make various types of acessible tables.
+
+## Best Use case of Tables
+
+*   Use tables only for true tabular data.
+*   Use simple tables, complex tables can be split into multiple simple tables.
+*   Identify tables by captions or headings that are separate from the table content.
+*   Provide summaries and takeaways in the surrounding text.
+*   Have single column and/or single row meaningful and unique headings.
+*   Do not leave blank cells.
+
+## Table Techniques to Avoid Under Most Circumstances
+
+*   Visually hidden summary/description information.
+*   Blank cells.
+*   Spanned cells (also known as joined/merged cells).
+*   Complex tables.
+
+## Table Techniques You Should Not Use:
+
+*   Nested tables.
+*   Layout tables.
+*   Tables with only 1 row or 1 column of information
+
+## Table Headings or Captions
+
+Tables should have an identifying title or caption associated with but outside of the table data itself. In general, the best place is just before the table, so that a screen reader identifies the table before going into the details.
+
+## Table Description/Summary
+
+Text in the body of the document should tell what the author desires for the end user to understand from the table if it is not merely a presentation of data. If the structure or use of a table is complex enough that it needs an explanation, it likely is not very accessible and should be simplified. We do not recommend the use of visually hidden description/summary sections, such as alt text, except as needed to support specific assistive technologies as specified in the tutorials for specific document types, e.g., Microsoft Word, HTML.
+
+## Blank Cells
+
+Do not leave blank cells for either data or headings. If appropriate values are NA or n/a or 0 or "left blank" use them to help prevent assistive technology users from getting lost.
+
+## Column/Row Headings
+
+Column/Row headings indicate the organization of the table, read by screen readers to help users understand the context of the information they are hearing. Without a column or row heading, a screen reader user may hear "one hundred twelve" for "112" and not know if it is the top speed or the horsepower of a vehicle. Column Headings should be as simple and meaningful as possible to their intended/expected audience. The first cell in each row should be a meaningful identifier of the row's content, not a row number.
+
+## Table Complexity
+
+Tables can be classified as simple or complex. Simple tables are the easiest for assistive technology to interpret and generally have 1 header for each column, 1 header for each row or both row and column headers. Only simple tables are recommended for proper understanding and accessibility by all.
+
+**Table 1. Example of Simple Table**
+    <table>
+        <tr>
+          <th>Date</th>
+          <th>Event</th>
+          <th>Venue</th>
+        </tr>
+        <tr>
+          <td>12 February</td>
+          <td> Screening Rogue One </td>
+          <td>Main Hall</td>
+        </tr>
+        <tr>
+            <td>22 February</td>
+            <td> Screening of Andor </td>
+            <td>Main Hall</td>
+          </tr>
+      </table>
+      
+
+# Images 
+##  Summary 
+*   Always Alt-text your images, unless they are decorative only
+*   A good alt-text is understands the context and the audience. It also is concise and objective.
+*   When a larger description is necessary, it is okay to convert an image to another fomat (i.e converting a graph to table) under the image.
+
+
+    <p>Alternative text is text that describes visuals, such as images, clip art, charts, and graphics. The objective of alternative text is to serve the same purpose and convey the same information as the image being provided. Alternative text ensures the same experience for persons using assistive technologies, such as a screen reader, as well as those with varying degrees of visual or cognitive impairments.</p>
+
+    <h2>Elements that Require Alternative Text</h2>
+
+<p>If a visual is being used to convey information, alternative text is required. </p>
+
+<h2>Creating good Alt Text</h2>
+<h3>Understand the Context</h3>
+
+<p>Alternative text for images may vary depending on the context surrounding them. Context should be used to avoid repetition of text surrounding the image, as well as basic concepts and terms that the user is already familiar with.</p>
+
+
+<h3>Audience</h3>
+<p>When writing alternative text, it is important to take your audience into consideration. If the image is being used in a lecture, think about what your audience already knows. Use vocabulary and phrases that are appropriate for your audience. Use of details or examples that the user will understand will make your alternative text description most effective.</p>
+
+
+
+<p>Alternative text should be as descriptive as is appropriate. No more than a few words are necessary but a short sentence or two might be appropriate in some instances. Do not be redundant: information previously presented in surrounding text should not be repeated.</p>
+
+
+
+<p>When creating alternative text, it is important to remain objective. Do not interpret or analyze the content for the user. Your description should include only what is seen since the purpose of alternative text is to provide the user with the same information as a sighted user. For images that require additional information for comprehension or a takeaway interpretation, this should be reflected in the text surrounding the image, not in the alternative text. The following example is a bar chart image followed by two options: one includes alt text that references a following table which includes all the data in the bar chart and the second option shows a less recommended approach that is often necessary with third party documents such as PDFs.</p>
+<h3>Objective</h3>
+
+
+<p>Alternative text should use descriptive language that adds meaning. Avoid using the phrase "image of..." or "graphic of..." at the beginning of your alternative text. If the medium of the image is important, such as a map, drawing, screenshot, photograph, etc., then that would be useful to include at the beginning of your alternative text. Abbreviations and symbols should be written out to ensure accuracy from a screen reader. Lastly, confirm spelling, punctuation, and grammar are accurate throughout your description.</p>
+
+<h3>Language</h3>
+
+<p>Alternative text should use descriptive language that adds meaning. Avoid using the phrase "image of..." or "graphic of..." at the beginning of your alternative text. If the medium of the image is important, such as a map, drawing, screenshot, photograph, etc., then that would be useful to include at the beginning of your alternative text. Abbreviations and symbols should be written out to ensure accuracy from a screen reader. Lastly, confirm spelling, punctuation, and grammar are accurate throughout your description.</p>
+
+
+<h2>Decorative Images</h2>
+<p>Decorative images are images that provide no information and are used for purely aesthetic purposes. Decorative images do not need alternative text but should be marked as decorative (when the option is available).</p>
+
+
+
+</section>
+
