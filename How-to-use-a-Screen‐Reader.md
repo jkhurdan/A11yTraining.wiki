@@ -117,4 +117,220 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
 </tbody></table>
 
 <h2> Forms/Interactive Content </h2>
+<h4> NVDA </h4>
+<p> The following takes into account you using the Caps Lock key as your identifier. If you didn't select this option at the start-up screen, use Insert instead. </p>
+<table>
+    <tbody><tr>
+        <th> Description </th>
+        <th> Command  </th>
+    </tr>
+    <tr> 
+        <td> Navigation Checkboxes </td>
+        <td> Down Arrow or X </td>
+    </tr>
+    <tr> 
+        <td> Select or Deselect Checkboxes </td>
+        <td> Space bar </td>
+    </tr>
+    <tr> 
+        <td> Navigate Radio Button (also Selects it) </td>
+        <td> Down Arrow </td>
+    </tr>
+    <tr> 
+        <td> Select Radio button </td>
+        <td>  Because you can only select one option as you press your down arrow it will automatically select the next option. You can use the up/down arrows to select your answer, and then press tab to move to next question or submit option. </td>
+    </tr>
+    <tr> 
+        <td> Open Combo-Boxes/Drop downs </td>
+        <td>  Alt + Down Arrow </td>
+    </tr>
+    <tr> 
+        <td> Browses/select Options </td>
+        <td>  Down arrow <br> For single select, press tab after selection, for multi-select see below. </td>
+    </tr>
+    <tr> 
+        <td> Select multiple options </td>
+        <td>  Shift plus Up/Down arrow </td>
+    </tr>
+    <tr> 
+        <td> Focus Mode </td>
+        <td>  Insert + Space bar <br> Focus mode is designed to narrow the focus to just the form controls opposed to standard browsing controls. </td>
+    </tr>
+    
 
+</tbody></table>
+
+<h2> Level 2: Rotators </h2>
+
+
+<h3> Level 2- Keyboard Commands </h3>
+<h4> NVDA </h4>
+<p> The following takes into account you using the Caps Lock key as your identifier. If you didn't select this option at the start-up screen, use Insert instead. </p>
+<table>
+    <tbody><tr>
+        <th> Description </th>
+        <th> Command  </th>
+    </tr>
+    <tr> 
+        <td> Open Rotator </td>
+        <td> Caps Lock + F7 <br> Insert + F7 </td>
+    </tr>
+</tbody></table>
+
+<h3> Demo of Rotator </h3>
+<!-- Demo 3 -->
+<video width="100%" controls="">
+    <source src="[videos/01 Level 2 Demo.mp4](view-source:file:///Users/jasonkhurdan/Library/CloudStorage/Box-Box/Share-OITA/Publications/Using%20a%20Screen%20Reader/videos/01%20Level%202%20Demo.mp4)" type="video/mp4">
+  Your browser does not support the video tag.
+  </video> 
+
+<h2> Game: Tables </h2>
+<details>
+    <summary> What was the fat content of Cottage Cheese? </summary>
+    <table>
+        <tbody><tr>
+            <th> Type of Cheese </th>
+            <th> Calories </th>
+            <th> Protein </th>
+            <th> Fat </th>
+            <th>Carbs</th>
+            <th>Sodium  (% of daily value)</th>
+            <th>Calcium (% of daily value) </th>
+        </tr>
+        <tr>
+             <th>Mozzarella </th>
+            <td>85</td>
+            <td>6 g</td>
+            <td> 6 g </td>
+            <td>1 g</td>
+            <td>6% </td>
+            <td>11% </td>
+        </tr>
+    
+        <tr>
+            <th>Blue cheese</th>
+            <td>100</td>
+            <td>6 g </td>
+            <td>8 g </td>
+            <td>1 g </td>
+            <td>14%</td>
+            <td>12%</td>
+        </tr>
+        <tr>
+           <th>Feta</th>
+            <td>75</td>
+            <td>4 g </td>
+            <td>6 g </td>
+            <td>1 g </td>
+            <td>14%</td>
+            <td>11%</td>
+        </tr>
+        <tr>
+            <th>Cottage Cheese</th>
+            <td>23</td>
+            <td>3 g </td>
+            <td>.8 g </td>
+            <td>1.3 g </td>
+            <td>4%</td>
+            <td>2.3 %</td>
+        </tr>
+        <tr>
+           <th>Ricotta </th>
+            <td>42</td>
+            <td>2 g </td>
+            <td>2.9 g </td>
+            <td>2 g </td>
+            <td>1.4%</td>
+            <td>4.5% </td>
+        </tr>
+    </tbody></table>
+</details>
+<p> &nbsp;</p>
+<!-- Demo 4 -->
+<video width="100%" controls="">
+    <source src="[videos/04 Tables.mp4](view-source:file:///Users/jasonkhurdan/Library/CloudStorage/Box-Box/Share-OITA/Publications/Using%20a%20Screen%20Reader/videos/04%20Tables.mp4)" type="video/mp4">
+  Your browser does not support the video tag.
+  </video> 
+
+<h2> Advanced Commands </h2>
+<h4> NVDA </h4>
+<p> The following takes into account you using the Caps Lock key as your identifier. If you didn't select this option at the start-up screen, use Insert instead. </p>
+<table>
+    <tbody><tr>
+        <th> Description  </th>
+        <th> Key-Command </th>
+    </tr>
+    <tr> 
+        <td> Skip to table </td>
+        <td> T </td>
+    </tr>
+    <tr> 
+        <td>  Navigate between cells </td>
+        <td> Hold Ctrl + Alt, then use arrow keys  </td>
+    </tr>
+    <tr> 
+        <td> Jump to next Heading  </td>
+        <td>  H (or press 1-6 to jump to next heading level of the number) </td>
+    </tr>
+    <tr> 
+        <td> Jump to next button  </td>
+        <td> B  </td>
+    </tr>
+    <tr> 
+        <td> Go to top of page  </td>
+        <td> Ctrl + Home </td>
+    </tr>
+    <tr> 
+        <td> Go to bottom of page  </td>
+        <td> Ctrl + End </td>
+    </tr>
+   
+
+</tbody></table>
+
+<h2> PDFs/PPTs and other applications </h2>
+
+<h3> PDF Commands </h3>
+<table>
+    <tbody><tr>
+        <th> Description  </th>
+        <th> Key-Command </th>
+    </tr>
+    <tr> 
+        <td> Read Next/Previous Line </td>
+        <td> Down Arrow/ Up Arrow </td>
+    </tr>
+    <tr> 
+        <td>  Read Next/Previous Paragraph </td>
+        <td> p <br> Shift + P (previous)  </td>
+    </tr>
+    <tr> 
+        <td> Read continuously (Say All)  </td>
+        <td>  Cap + Down Arrow </td>
+    </tr>
+    <tr> 
+        <td> Go to a page  </td>
+        <td> Ctrl + Shift + N  </td>
+    </tr>
+    <tr> 
+        <td> Go to Next/Previous page  </td>
+        <td> Ctrl + Page Down <br> Ctrl + Page Up (previous) </td>
+    </tr>
+    <tr> 
+        <td> Open list of Elements (i.e Headings)  </td>
+        <td> Caps Lock + F7, then Alt + H </td>
+    </tr>
+   
+
+</tbody></table>
+
+<p> See 247 Documents full list of <a href="[https://247accessibledocuments.com/cheat-sheet-screen-reader-commands-for-jaws-nvda-pdf/](view-source:https://247accessibledocuments.com/cheat-sheet-screen-reader-commands-for-jaws-nvda-pdf/)"> PDF Commands </a></p>
+
+<h3> Microsoft Applications</h3>
+<ul>
+    <li><a href="[https://support.microsoft.com/en-us/office/basic-tasks-using-a-screen-reader-with-word-3e47346a-7876-450e-bcbf-0a4fe6576981](view-source:https://support.microsoft.com/en-us/office/basic-tasks-using-a-screen-reader-with-word-3e47346a-7876-450e-bcbf-0a4fe6576981)"> Basic Tasks using a screen reader with Word </a></li>
+    <li><a href="[https://support.microsoft.com/en-us/office/use-a-screen-reader-to-work-with-slides-in-powerpoint-566c021b-7fe5-4f96-a0f7-eca68335f991](view-source:https://support.microsoft.com/en-us/office/use-a-screen-reader-to-work-with-slides-in-powerpoint-566c021b-7fe5-4f96-a0f7-eca68335f991)"> Basic Tasks using a screen reader with Power Point </a></li>
+</ul>
+
+<h2> Where OCR Fails </h2>
+<p> In this example you will see the <a href="[https://youtu.be/-PhKsh1bqFE?si=84VWC1XfeVbqjLF-&amp;t=193](view-source:https://youtu.be/-PhKsh1bqFE?si=84VWC1XfeVbqjLF-&t=193)">difference between 3 types of PDFS</a>, in addition to where an OCR engine might fail to OCR an entire document </p>
