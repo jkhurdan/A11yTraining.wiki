@@ -422,7 +422,9 @@ Ways that this might impact an individual, includes but is not limited to:
 ⠀
 ## d/Deaf and Hard of Hearing
 Deaf (uppercase D) is used to describe people who identify as culturally Deaf and are actively engaged with the Deaf community. Deaf with a capital D indicates a cultural identity for people with hearing loss who share a common culture and who usually have a shared sign language. 
+
 When written as deaf (lowercase d) it refers to the physical condition of having hearing loss. People who identify as deaf with a lowercase ‘d’ don’t always have a strong connection to the Deaf community and don’t always use sign language. They may prefer to communicate with speech. 
+
 Lastly Hard of Hearing is a widely-accepted term to describe mild to moderate hearing loss. A person who is hard-of-hearing often does not use sign language as their first or preferred language. This may be due to them never having the opportunity to learn a sign language, or preferring not to.
 
 **Designing for users who are d/Deaf or Hard of Hearing**
