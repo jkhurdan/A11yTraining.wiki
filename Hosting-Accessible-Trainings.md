@@ -38,8 +38,8 @@ If you require accommodations for this event please email [Insert name of Person
 
 If someone responds to your email, and you have questions on how to manage that request, feel free to reach out to our office at: accessibility-support@rutgers.edu. We can help you understand what is being requested, and point you in the right direction on what to do next.
 
-# Designing with Accessibility in Mind
-## Auto-Captions vs. American Sign Language (ASL)
+## Designing with Accessibility in Mind
+### Auto-Captions vs. American Sign Language (ASL)
 
 It may be tempting in an effort to make the most accessible event to want to arrange an interpreter. While this is great that you're looking to make your event more inclusive, not every d/Deaf person knows ASL. Furthermore, if no individual attends who understands it, it won't provide any additional benefit.
 
@@ -79,64 +79,333 @@ Whether presenting online or in-person its helpful to have something to follow a
 * [Microsoft Accessibility Checker](https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f) : If you building a syllabus, outline of your presentation, or handing out notes made from Word, its reccommended you use this tool to check that information first.
 * [PDF Validator](https://commonlook.com/accessibility-software/pdf-validator/): This will scan your PDF and identify any issues with accessibility it may have.
 
-⠀**Style Guides based on disability type**
-The following are do's and don't when ~[Designing for Accessibility](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK)~, as provided by UKhomeoffice. 
+### Style Guides based on disability type
+The following are do's and don't when [Designing for Accessibility](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK), as provided by UKhomeoffice. 
 **Designing for users on the autistim spectrum**
-| **Do** | **Don't** |
-|:-:|:-:|
-| Use simple colours | use bright contrasting colours |
-| write in plain language | use figures of speech and idioms |
-| use simple sentences and bullets | create a wall of text |
-| make buttons descriptive (i.e Attach files) | make buttons vague and unpredictable (i.e Click here!) |
-| build simple and consistent layouts | build complex and cluttered layouts |
-**Designing for users of Screen Readers**
-| **Do** | **Don't** |
-|:-:|:-:|
-| describe images and provide transcripts for video | only show information in an image or video |
-| follow a linear logical layout | spread content all over a page |
-| structure content using HTML | rely on text size and placement for structure |
-| build for keyboard use only | force mouse or screen use |
-| write descriptive links and headings (i.e Contact us) | write uninformative links and headings (i.e Click Here) |
-**Designing for uses with Low Vision**
-| **Do** | **Don't** |
-|:-:|:-:|
-| use good colour contrasts and a readable font size | use low colour contrasts and small font size |
-| publish all information on web pages | bury information in downloads |
-| use a combination of colour, shapes and text | only use colour to convey meanin |
-| follow a linear, logical layout | spread content all over a page |
-| put buttons and notifications in context | separate actions from their context |
-**Designing for users with dyslexia**
-| **Do** | **Don't** |
-|:-:|:-:|
-| use images and diagrams to support text | use large blocks of heavy text |
-| align text to the left and keep a consistent layout | underline words, use italics or write in capitals |
-| consider producing materials in other formats (for example audio or video) | force users to remember things from previous pages - give reminders and prompts |
-| keep content short, clear and simple | rely on accurate spelling - use autocorrect or provide suggestions |
-| let users change the contrast between background and text | put too much information in one place |
-**Designing for users with physical or motor disabilities**
-| **Do** | **Don't** |
-|:-:|:-:|
-| make large clickable actions | demand precision |
-| give clickable elements space | bunch interactions together |
-| design for keyboard or speech only use | make dynamic content that requires a lot of mouse movement |
-| design with mobile and touchscreen in mind | have short time out windows |
-| provide shortcuts (i.e enter your zip code to autofill address) | tire users with lots of typing and scrolling |
-**Designing for users who are d/Deaf or Hard of Hearing**
-| **Do** | **Don't** |
-|:-:|:-:|
-| write in plain language | use complicated words or figures of speech |
-| use subtitles or provide transcripts for videos | put content in audio or video only |
-| use a linear, logical layout | make complex layouts and menus |
-| break up content with sub-headings, images and videos | make users read long blocks of content |
-| let users ask for their preferred communication support when booking appointments | make telephone the only means of contact for users |
-**Designing for users with anxiety**
-| **Do** | **Don't** |
-|:-:|:-:|
-| give users enough time to complete an action | rush users or set impractical time limits |
-| explain what will happen after completing a service | leave users confused about next steps or timeframes |
-| make important information clear | leave users uncertain about the consequences of their actions |
-| give users the support they need to complete a service | make support or help hard to access |
-| let users check their answers before they submit them | leave users questioning what answers they gave |
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+      <tr>
+        <td> Use simple colours </td>
+        <td> use bright contrasting colours </td>
+      </tr>
+      <tr>
+        <td> write in plain language  </td>
+        <td> use figures of speech and idioms  </td>
+      </tr>
+      <tr>
+        <td> use simple
+            sentences and
+            bullets </td>
+        <td> create a wall
+            of text  </td>
+      </tr>
+      <tr>
+        <td>  make buttons
+            descriptive  (i.e Attach files)</td>
+        <td>  make buttons
+            vague and
+            unpredictable (i.e Click here!) </td>
+      </tr>
+      <tr>
+        <td>  build simple and
+            consistent layouts </td>
+        <td> build complex and
+            cluttered layouts  </td>
+      </tr>
+</table>
+
+**Designing for users of Screen Readers** 
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td>  describe images
+            and provide
+            transcripts
+            for video </td>
+        <td>  only show
+            information in an
+            image or video </td>
+      </tr>
+      <tr>
+        <td> follow a linear
+            logical layout  </td>
+        <td> spread content
+            all over a page  </td>
+      </tr>
+      <tr>
+        <td>  structure content
+            using HTML </td>
+        <td>  rely on text size
+            and placement
+            for structure </td>
+      </tr>
+      <tr>
+        <td> build for keyboard
+            use only  </td>
+        <td> force mouse or
+            screen use  </td>
+      </tr>
+      <tr>
+        <td>  write descriptive
+            links and headings (i.e Contact us) </td>
+        <td> write uninformative
+            links and headings (i.e Click Here)  </td>
+      </tr>
+</table>
+
+**Designing for uses with Low Vision **
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td> use good colour
+            contrasts and a
+            readable font size  </td>
+        <td> use low colour
+            contrasts and small
+            font size  </td>
+      </tr>
+      <tr>
+        <td> publish all information
+            on web pages  </td>
+        <td> bury information
+            in downloads  </td>
+      </tr>
+      <tr>
+        <td> use a combination
+            of colour, shapes
+            and text  </td>
+        <td>  only use colour to
+            convey meanin </td>
+      </tr>
+      <tr>
+        <td> follow a linear,
+            logical layout  </td>
+        <td> spread content all
+            over a page  </td>
+      </tr>
+      <tr>
+        <td> put buttons and
+            notifications in
+            context  </td>
+        <td> separate actions
+            from their context  </td>
+      </tr>
+  
+</table>
+
+**Designing for users with dyslexia **
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td> use images and
+            diagrams to
+            support text  </td>
+        <td> use large
+            blocks of
+            heavy text  </td>
+      </tr>
+      <tr>
+        <td> align text to the
+            left and keep a
+            consistent layout  </td>
+        <td> underline words,
+            use italics or
+            write in capitals  </td>
+      </tr>
+      <tr>
+        <td> consider producing
+            materials in other
+            formats (for example
+            audio or video)  </td>
+        <td> force users to remember
+            things from previous
+            pages - give reminders
+            and prompts  </td>
+      </tr>
+      <tr>
+        <td> keep content
+            short, clear
+            and simple  </td>
+        <td> rely on accurate
+            spelling - use
+            autocorrect or
+            provide suggestions  </td>
+      </tr>
+      <tr>
+        <td> let users change the
+            contrast between
+            background and text  </td>
+        <td> put too much
+            information in
+            one place  </td>
+      </tr>
+
+</table>
+
+**Designing for users with physical or motor disabilities **
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td> make large
+            clickable actions  </td>
+        <td> demand
+            precision  </td>
+      </tr>
+      <tr>
+        <td> give clickable
+            elements space  </td>
+        <td> bunch
+            interactions
+            together  </td>
+      </tr>
+      <tr>
+        <td> design for
+            keyboard or
+            speech only
+            use  </td>
+        <td> make dynamic
+            content that
+            requires a lot of
+            mouse movement  </td>
+      </tr>
+      <tr>
+        <td> design with mobile
+            and touchscreen
+            in mind  </td>
+        <td> have short
+            time out
+            windows  </td>
+      </tr>
+      <tr>
+        <td> provide shortcuts (i.e enter your zip code to autofill address) </td>
+        <td>  tire users
+            with lots of
+            typing and
+            scrolling </td>
+      </tr>
+</table>
+
+**Designing for users who are d/Deaf or Hard of Hearing **
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td> write in
+            plain language  </td>
+        <td>  use complicated
+            words or figures
+            of speech </td>
+      </tr>
+      <tr>
+        <td> use subtitles
+            or provide
+            transcripts for
+            videos  </td>
+        <td> put content in
+            audio or video
+            only  </td>
+      </tr>
+      <tr>
+        <td> use a linear,
+            logical layout  </td>
+        <td> make complex
+            layouts and
+            menus  </td>
+      </tr>
+      <tr>
+        <td> break up content
+            with sub-headings,
+            images and videos  </td>
+        <td> make users
+            read long blocks
+            of content  </td>
+      </tr>
+      <tr>
+        <td>  let users ask for their
+            preferred communication
+            support when booking
+            appointments </td>
+        <td> make telephone
+            the only means of
+            contact for users  </td>
+      </tr>
+</table>
+
+** Designing for users with anxiety**
+
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td> give users enough
+            time to complete
+            an action  </td>
+        <td> rush users or set
+            impractical time
+            limits </td>
+      </tr>
+      <tr>
+        <td> explain what
+            will happen after
+            completing a
+            service  </td>
+        <td> leave users
+            confused about
+            next steps or
+            timeframes  </td>
+      </tr>
+      <tr>
+        <td> make important
+            information clear  </td>
+        <td> leave users
+            uncertain about
+            the consequences
+            of their actions  </td>
+      </tr>
+      <tr>
+        <td> give users the
+            support they
+            need to complete
+            a service  </td>
+        <td> make support
+            or help hard to
+            access  </td>
+      </tr>
+      <tr>
+        <td>  let users check
+            their answers
+            before they
+            submit them </td>
+        <td> leave users
+            questioning what
+            answers they gave  </td>
+      </tr>
+</table>
 
 # During the event
 ### General Guidance
