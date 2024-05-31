@@ -29,34 +29,55 @@ The CDC estimated there are about 61 Million adults in the United States who liv
         </tr>
     </table>
 
-### Accommodation request notice
+## Accommodation request notice
 It's important on all of your advertisement, including any registration page, that you are asking participants if they are in need of accommodations. There should be a clear process for requesting them. For example we recommend including on your email communication, website, or registration for a line that reads:
 
 If you require accommodations for this event please email [Insert name of Person] at [Insert Email Address].
 
-**Managing a request notice**
+### Managing a request notice
 
 If someone responds to your email, and you have questions on how to manage that request, feel free to reach out to our office at: accessibility-support@rutgers.edu. We can help you understand what is being requested, and point you in the right direction on what to do next.
 
-Designing with Accessibility in Mind
-**Auto-Captions vs. American Sign Language (ASL)**
+# Designing with Accessibility in Mind
+## Auto-Captions vs. American Sign Language (ASL)
+
 It may be tempting in an effort to make the most accessible event to want to arrange an interpreter. While this is great that you're looking to make your event more inclusive, not every d/Deaf person knows ASL. Furthermore, if no individual attends who understands it, it won't provide any additional benefit.
+
 On the other side of the coin, captioning can benefit everyone whether that be individuals where English is a second language, or the audience in the back of the room having difficulty following along.
+
 Whether you are conducting your training, you should consider using auto-captions as a baseline for open access. Not only is it your cheapest option, but will provide access to the most amount of people. It's important to note that Auto-captions are about 80% accurate, and should there be a d/Deaf or Hard of Hearing Individual, this may not be suitable as an accommodation (see above).
+
 Below are some options available for both in-person and remote settings (pending there hasn't been a formal request):
-| **Item** | **Description** |
-|:-:|:-:|
-| Zoom/Teams/Webex Auto-Captions (Free) | If you are using a major conferencing tool, like Zoom, many have an ability to turn on auto-captions. In some cases this needs to be enabled by the host before participants can view them. |
-| ~[PowerPoint Auto Captions](https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f)~(Free) | Microsoft 365 allows for you to enable auto-caption when in presentation mode. |
-| ~[Zip Captions](https://zipcaptions.app/)~(Free) | This is a free online tool that allows you to present captions live to an audience, and also to stream them out to viewers phones. This lets them watch the live transcript without worrying about line of sight. |
-**PowerPoint Accessibility**
-Many people will present in-person or remotely via powerpoint. It's important that if you are sharing your powerpoint, that you are building it with accessibility in mind. You can use the ~[Microsoft Accessibility Checker](https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f)~ to run a scan of your slide deck and identify issues.
-You are also encouraged to sign up for ~[Deque University](https://it.rutgers.edu/digital-accessibility/deque/)~, that has many self paced videos on how to build accessible decks.
+<table>
+        <tr>
+            <th> Item </th>
+            <th> Description </th>
+        </tr>
+        <tr>
+            <td> Zoom/Teams/Webex Auto-Captions (Free) </td>
+            <td> If you are using a major conferencing tool, like Zoom, many have an ability to turn on auto-captions. In some cases this needs to be enabled by the host before participants can view them.  </td>
+        </tr>
+        <tr>
+            <td> <a href="https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f"> PowerPoint Auto Captions </a> (Free) </td>
+            <td> Microsoft 365 allows for you to enable auto-caption when in presentation mode.  </td>
+        </tr>
+        <tr>
+            <td> <a href="https://zipcaptions.app/"> Zip Captions </a> (Free) </td>
+            <td> This is a free online tool that allows you to present captions live to an audience, and also to stream them out to viewers phones. This lets them watch the live transcript without worrying about line of sight. </td>
+        </tr>
+    </table>
+
+### PowerPoint Accessibility
+Many people will present in-person or remotely via PowerPoint. It's important that if you are sharing your PowerPoint, that you are building it with accessibility in mind. You can use the [Microsoft Accessibility Checker](https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f) to run a scan of your slide deck and identify issues.
+
+You are also encouraged to sign up for [Deque University](https://it.rutgers.edu/digital-accessibility/deque/), that has many self paced videos on how to build accessible decks.
+
 See our Style Guide for more information about fonts, colors, and other items to help make your powerpoint even more accessible.
-**Handouts/Alternative Formats**
+
+### Handouts/Alternative Formats
 Whether presenting online or in-person its helpful to have something to follow along with. This could be an accessible version of your powerpoint, or an alternate document with the same information. It's important that if you are providing documents you are checking to make sure they are accessible. Below are a few options to help you do so:
-* ~[Microsoft Accessibility Checker](https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f)~ : If you building a syllabus, outline of your presentation, or handing out notes made from Word, its reccommended you use this tool to check that information first.
-* ~[PDF Validator](https://commonlook.com/accessibility-software/pdf-validator/)~: This will scan your PDF and identify any issues with accessibility it may have.
+* [Microsoft Accessibility Checker](https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f) : If you building a syllabus, outline of your presentation, or handing out notes made from Word, its reccommended you use this tool to check that information first.
+* [PDF Validator](https://commonlook.com/accessibility-software/pdf-validator/): This will scan your PDF and identify any issues with accessibility it may have.
 
 ⠀**Style Guides based on disability type**
 The following are do's and don't when ~[Designing for Accessibility](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK)~, as provided by UKhomeoffice. 
