@@ -80,43 +80,11 @@ Whether presenting online or in-person its helpful to have something to follow a
 * [PDF Validator](https://commonlook.com/accessibility-software/pdf-validator/): This will scan your PDF and identify any issues with accessibility it may have.
 
 ### Style Guides based on disability type
-The following are do's and don't when [Designing for Accessibility](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK), as provided by UKhomeoffice. 
+The following includes do's and don't when [Designing for Accessibility](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK), as provided by UKhomeoffice. 
 
-**Designing for users on the autistim spectrum**
-<table>
-    <tr>
-        <th> Do </th>
-        <th> Don't </th>
-    </tr>
-      <tr>
-        <td> Use simple colours </td>
-        <td> use bright contrasting colours </td>
-      </tr>
-      <tr>
-        <td> write in plain language  </td>
-        <td> use figures of speech and idioms  </td>
-      </tr>
-      <tr>
-        <td> use simple
-            sentences and
-            bullets </td>
-        <td> create a wall
-            of text  </td>
-      </tr>
-      <tr>
-        <td>  make buttons
-            descriptive  (i.e Attach files)</td>
-        <td>  make buttons
-            vague and
-            unpredictable (i.e Click here!) </td>
-      </tr>
-      <tr>
-        <td>  build simple and
-            consistent layouts </td>
-        <td> build complex and
-            cluttered layouts  </td>
-      </tr>
-</table>
+To see our full guide to designing content read our [Accessible Content Guide](https://github.com/jkhurdan/A11yTraining/wiki/Accessible-Content-Guide).
+
+
 
 **Designing for users of Screen Readers** 
 
@@ -205,6 +173,117 @@ The following are do's and don't when [Designing for Accessibility](https://gith
   
 </table>
 
+
+**Designing for users with physical or motor disabilities**
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td> make large
+            clickable actions  </td>
+        <td> demand
+            precision  </td>
+      </tr>
+      <tr>
+        <td> give clickable
+            elements space  </td>
+        <td> bunch
+            interactions
+            together  </td>
+      </tr>
+      <tr>
+        <td> design for
+            keyboard or
+            speech only
+            use  </td>
+        <td> make dynamic
+            content that
+            requires a lot of
+            mouse movement  </td>
+      </tr>
+      <tr>
+        <td> design with mobile
+            and touchscreen
+            in mind  </td>
+        <td> have short
+            time out
+            windows  </td>
+      </tr>
+      <tr>
+        <td> provide shortcuts (i.e enter your zip code to autofill address) </td>
+        <td>  tire users
+            with lots of
+            typing and
+            scrolling </td>
+      </tr>
+</table>
+
+
+
+# During the event
+## General Guidance
+Here are some helpful tips to remember when presenting:
+* Have Good Lighting
+* Speak Clearly
+* Use Clear and Simple Language
+* Describe visuals
+* Repeat Questions
+* Identify Speakers
+* Don't use flashing content
+* Include trigger warnings
+* Understand Assistive technology, and ensure it works before starting
+
+## Users with Cognitive Disabilities
+A Cognitive Disabilities "include conditions such as aphasia, autism, attention deficit, dyslexia, dyscalculia, and memory loss."
+
+Ways that this might impact an individual, includes but is not limited to:
+* Attention – the ability to focus and keep focused on the current task
+* Processing Speed – the rate at which the brain handles information
+* Short-Term Memory – the ability to retain information for short periods of time
+* Long-Term Memory – the ability to store and recall information for later use
+* Logic & Reasoning – the ability to reason, prioritize, and plan
+* Language Processing – the ability to recognize letters and words and the ability to understand written or spoken language
+* Math Processing – the ability to recognize numbers and symbols and the ability to understand and calculate simple math
+
+**Designing for users on the autistim spectrum**
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+      <tr>
+        <td> Use simple colours </td>
+        <td> use bright contrasting colours </td>
+      </tr>
+      <tr>
+        <td> write in plain language  </td>
+        <td> use figures of speech and idioms  </td>
+      </tr>
+      <tr>
+        <td> use simple
+            sentences and
+            bullets </td>
+        <td> create a wall
+            of text  </td>
+      </tr>
+      <tr>
+        <td>  make buttons
+            descriptive  (i.e Attach files)</td>
+        <td>  make buttons
+            vague and
+            unpredictable (i.e Click here!) </td>
+      </tr>
+      <tr>
+        <td>  build simple and
+            consistent layouts </td>
+        <td> build complex and
+            cluttered layouts  </td>
+      </tr>
+</table>
+
 **Designing for users with dyslexia**
 
 <table>
@@ -256,102 +335,6 @@ The following are do's and don't when [Designing for Accessibility](https://gith
             one place  </td>
       </tr>
 
-</table>
-
-**Designing for users with physical or motor disabilities**
-
-<table>
-    <tr>
-        <th> Do </th>
-        <th> Don't </th>
-    </tr>
-    <tr>
-        <td> make large
-            clickable actions  </td>
-        <td> demand
-            precision  </td>
-      </tr>
-      <tr>
-        <td> give clickable
-            elements space  </td>
-        <td> bunch
-            interactions
-            together  </td>
-      </tr>
-      <tr>
-        <td> design for
-            keyboard or
-            speech only
-            use  </td>
-        <td> make dynamic
-            content that
-            requires a lot of
-            mouse movement  </td>
-      </tr>
-      <tr>
-        <td> design with mobile
-            and touchscreen
-            in mind  </td>
-        <td> have short
-            time out
-            windows  </td>
-      </tr>
-      <tr>
-        <td> provide shortcuts (i.e enter your zip code to autofill address) </td>
-        <td>  tire users
-            with lots of
-            typing and
-            scrolling </td>
-      </tr>
-</table>
-
-**Designing for users who are d/Deaf or Hard of Hearing**
-
-<table>
-    <tr>
-        <th> Do </th>
-        <th> Don't </th>
-    </tr>
-    <tr>
-        <td> write in
-            plain language  </td>
-        <td>  use complicated
-            words or figures
-            of speech </td>
-      </tr>
-      <tr>
-        <td> use subtitles
-            or provide
-            transcripts for
-            videos  </td>
-        <td> put content in
-            audio or video
-            only  </td>
-      </tr>
-      <tr>
-        <td> use a linear,
-            logical layout  </td>
-        <td> make complex
-            layouts and
-            menus  </td>
-      </tr>
-      <tr>
-        <td> break up content
-            with sub-headings,
-            images and videos  </td>
-        <td> make users
-            read long blocks
-            of content  </td>
-      </tr>
-      <tr>
-        <td>  let users ask for their
-            preferred communication
-            support when booking
-            appointments </td>
-        <td> make telephone
-            the only means of
-            contact for users  </td>
-      </tr>
 </table>
 
 **Designing for users with anxiety**
@@ -408,31 +391,10 @@ The following are do's and don't when [Designing for Accessibility](https://gith
       </tr>
 </table>
 
-# During the event
-## General Guidance
-Here are some helpful tips to remember when presenting:
-* Have Good Lighting
-* Speak Clearly
-* Use Clear and Simple Language
-* Describe visuals
-* Repeat Questions
-* Identify Speakers
-* Don't use flashing content
-* Include trigger warnings
-* Understand Assistive technology, and ensure it works before starting
 
-## Users with Cognitive Disabilities
-A Cognitive Disabilities "include conditions such as aphasia, autism, attention deficit, dyslexia, dyscalculia, and memory loss."
-
-Ways that this might impact an individual, includes but is not limited to:
-* Attention – the ability to focus and keep focused on the current task
-* Processing Speed – the rate at which the brain handles information
-* Short-Term Memory – the ability to retain information for short periods of time
-* Long-Term Memory – the ability to store and recall information for later use
-* Logic & Reasoning – the ability to reason, prioritize, and plan
-* Language Processing – the ability to recognize letters and words and the ability to understand written or spoken language
-* Math Processing – the ability to recognize numbers and symbols and the ability to understand and calculate simple math
-
+**Key Points** 
+* Provide as much structure and reference material as you can. This includes outlines of what will be taught, list of assignments with due dates, teaching materials (i.e PPTS) to help students follow along, etc.
+* Reinforcing   
 ⠀
 Some common teaching strategies can include:
 * Provide an outline of what will be taught - highlight key concepts and provide opportunities to practice new skills and concepts.
@@ -456,6 +418,57 @@ Some common teaching strategies can include:
 
 ⠀
 ## d/Deaf and Hard of Hearing
+
+
+**Designing for users who are d/Deaf or Hard of Hearing**
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td> write in
+            plain language  </td>
+        <td>  use complicated
+            words or figures
+            of speech </td>
+      </tr>
+      <tr>
+        <td> use subtitles
+            or provide
+            transcripts for
+            videos  </td>
+        <td> put content in
+            audio or video
+            only  </td>
+      </tr>
+      <tr>
+        <td> use a linear,
+            logical layout  </td>
+        <td> make complex
+            layouts and
+            menus  </td>
+      </tr>
+      <tr>
+        <td> break up content
+            with sub-headings,
+            images and videos  </td>
+        <td> make users
+            read long blocks
+            of content  </td>
+      </tr>
+      <tr>
+        <td>  let users ask for their
+            preferred communication
+            support when booking
+            appointments </td>
+        <td> make telephone
+            the only means of
+            contact for users  </td>
+      </tr>
+</table>
+
 **Key Points** 
 * DO NOT use offense language, like referring to the d/Deaf or Hard of Hearing student as 'Hearing impaired'.
 
