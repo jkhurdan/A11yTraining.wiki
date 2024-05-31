@@ -394,9 +394,12 @@ Ways that this might impact an individual, includes but is not limited to:
 
 **Key Points** 
 * Provide as much structure and reference material as you can. This includes outlines of what will be taught, list of assignments with due dates, teaching materials (i.e PPTS) to help students follow along, etc.
-* Reinforcing   
+* Write in plain language, and use simple sentences/bullets
+* Have multiple forms of receiving information (i.e written, verbal, visual)
+* Repeat key statements or instructions   
 ⠀
-Some common teaching strategies can include:
+
+**Some common teaching strategies can include:**
 * Provide an outline of what will be taught - highlight key concepts and provide opportunities to practice new skills and concepts.
 * Provide reading lists well before the start of a course so that reading can begin early.
 * Consider tailoring reading lists and provide guidance to key texts. Allow work to be completed on an in-depth study of a few texts rather than a broad study of many.
@@ -418,7 +421,8 @@ Some common teaching strategies can include:
 
 ⠀
 ## d/Deaf and Hard of Hearing
-
+Deaf (uppercase D) is used to describe people who identify as culturally Deaf and are actively engaged with the Deaf community. Deaf with a capital D indicates a cultural identity for people with hearing loss who share a common culture and who usually have a shared sign language. When written as deaf (lowercase d) it refers to the physical condition of having hearing loss. People who identify as deaf with a lowercase ‘d’ don’t always have a strong connection to the Deaf community and don’t always use sign language. They may prefer to communicate with speech. 
+Lastly Hard of Hearing is a widely-accepted term to describe mild to moderate hearing loss. A person who is hard-of-hearing often does not use sign language as their first or preferred language. This may be due to them never having the opportunity to learn a sign language, or preferring not to.
 
 **Designing for users who are d/Deaf or Hard of Hearing**
 
@@ -471,6 +475,10 @@ Some common teaching strategies can include:
 
 **Key Points** 
 * DO NOT use offense language, like referring to the d/Deaf or Hard of Hearing student as 'Hearing impaired'.
+* Speak to the individual (and look directly at the individual) and not to the interpreter
+* You can get their attention by tapping on their shoulder, waving your hand or other visual cue
+* Allow individuals an opportunity to read content you are presenting before you begin speaking
+*Repeat questions or statements made from students. 
 
 **Here are some suggestions:**
 
