@@ -88,52 +88,6 @@ To see our full guide to designing content read our [Accessible Content Guide](h
 
 
 
-**Designing for users with physical or motor disabilities**
-
-<table>
-    <tr>
-        <th> Do </th>
-        <th> Don't </th>
-    </tr>
-    <tr>
-        <td> make large
-            clickable actions  </td>
-        <td> demand
-            precision  </td>
-      </tr>
-      <tr>
-        <td> give clickable
-            elements space  </td>
-        <td> bunch
-            interactions
-            together  </td>
-      </tr>
-      <tr>
-        <td> design for
-            keyboard or
-            speech only
-            use  </td>
-        <td> make dynamic
-            content that
-            requires a lot of
-            mouse movement  </td>
-      </tr>
-      <tr>
-        <td> design with mobile
-            and touchscreen
-            in mind  </td>
-        <td> have short
-            time out
-            windows  </td>
-      </tr>
-      <tr>
-        <td> provide shortcuts (i.e enter your zip code to autofill address) </td>
-        <td>  tire users
-            with lots of
-            typing and
-            scrolling </td>
-      </tr>
-</table>
 
 
 
@@ -540,3 +494,52 @@ Each person may have their own preferences, so be sure you are communicating wit
 * Spell out any new or difficult words or names.
 * If the lecture relies on a demonstration, verbally describe what you are doing with clear, concise language. If the demonstration includes equipment or models that the student cannot see, allow the student to tactilely explore these items either during or before the lecture.
 
+
+# Physical/Motor 
+
+**Designing for users with physical or motor disabilities**
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td> make large
+            clickable actions  </td>
+        <td> demand
+            precision  </td>
+      </tr>
+      <tr>
+        <td> give clickable
+            elements space  </td>
+        <td> bunch
+            interactions
+            together  </td>
+      </tr>
+      <tr>
+        <td> design for
+            keyboard or
+            speech only
+            use  </td>
+        <td> make dynamic
+            content that
+            requires a lot of
+            mouse movement  </td>
+      </tr>
+      <tr>
+        <td> design with mobile
+            and touchscreen
+            in mind  </td>
+        <td> have short
+            time out
+            windows  </td>
+      </tr>
+      <tr>
+        <td> provide shortcuts (i.e enter your zip code to autofill address) </td>
+        <td>  tire users
+            with lots of
+            typing and
+            scrolling </td>
+      </tr>
+</table>
