@@ -423,6 +423,7 @@ The definition of visual impairment is “a decrease in the ability to see to a 
 Many Blind/Visually Impaired individuals will use a software called a screen reader, which will allow them to interact with their computer, phone, or tablet using their keyboard or touch gestures. 
 
 **Language Use**
+
 The debate continues about “person-first” vs. “identity-first” language, and the correct terms to use to describe those who are differently abled. Some organizations and people prefer the terms “blind person” or “visually impaired person.” Others encourage the use of “person who is blind” or “person with visual impairment.” 
 
 Each person may have their own preferences, so be sure you are communicating with that individual to understand their specific needs/wishes. 
