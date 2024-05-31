@@ -150,6 +150,7 @@ Here are some helpful tips to remember when presenting:
 * Include trigger warnings
 * Understand Assistive technology, and ensure it works before starting
 
+
 ## Users with Cognitive Disabilities
 A Cognitive Disabilities "include conditions such as aphasia, autism, attention deficit, dyslexia, dyscalculia, and memory loss."
 
@@ -417,6 +418,7 @@ Lastly Hard of Hearing is a widely-accepted term to describe mild to moderate he
 * Slow down the pace of communication slightly to facilitate understanding. Many lecturers talk too fast. Allow extra time for the student to ask or answer questions.
 * Repeat questions or statements made from the back of the room. Remember that students with hearing impairments are cut off from whatever happens outside their visual area.
 
+
 ## Blind/Visually Impaired
 The definition of visual impairment is “a decrease in the ability to see to a certain degree that causes problems not fixable by usual means, such as glasses.” Blindness is “the state of being unable to see due to injury, disease or genetic condition.”
 
@@ -521,8 +523,7 @@ Each person may have their own preferences, so be sure you are communicating wit
 * Control the lighting, and use natural light whenever possible. In some cases you may need to use lamps, which should be placed behind the student (on the same side as the stronger eye- for low vision students)
 * Offer enlarged print materials, and use SVGs over raster images (like .jpegs) on web content to allow images to scale appropriately
 * Use high contrast colors
-* Always state the name of who is speaking
-*  
+* Always state the name of who is speaking 
 
 **Here are some suggestions:**
 * Identify yourself by name, don't assume that the student who is blind or low vision will recognize you by your voice even though you have met before.
