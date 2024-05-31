@@ -419,7 +419,7 @@ Lastly Hard of Hearing is a widely-accepted term to describe mild to moderate he
 
 ## Blind/Visually Impaired
 
-**Designing for users of Screen Readers** 
+**Designing for users who are blind or use a Screen Reader** 
 
 <table>
     <tr>
