@@ -72,7 +72,7 @@ Many people will present in-person or remotely via PowerPoint. It's important th
 
 You are also encouraged to sign up for [Deque University](https://it.rutgers.edu/digital-accessibility/deque/), that has many self paced videos on how to build accessible decks.
 
-See our Style Guide for more information about fonts, colors, and other items to help make your powerpoint even more accessible.
+See our [Style Guide](https://github.com/jkhurdan/A11yTraining/wiki/Accessible-Content-Guide).for more information about fonts, colors, and other items to help make your powerpoint even more accessible.
 
 ### Handouts/Alternative Formats
 Whether presenting online or in-person its helpful to have something to follow along with. This could be an accessible version of your powerpoint, or an alternate document with the same information. It's important that if you are providing documents you are checking to make sure they are accessible. Below are a few options to help you do so:
@@ -86,11 +86,6 @@ To see our full guide to designing content read our [Accessible Content Guide](h
 
 
 
-
-
-
-
-
 # During the event
 ## General Guidance
 Here are some helpful tips to remember when presenting:
@@ -101,7 +96,6 @@ Here are some helpful tips to remember when presenting:
 * Repeat Questions
 * Identify Speakers
 * Don't use flashing content
-* Include trigger warnings
 * Understand Assistive technology, and ensure it works before starting
 
 
