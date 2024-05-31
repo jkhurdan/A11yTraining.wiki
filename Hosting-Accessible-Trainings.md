@@ -86,92 +86,6 @@ To see our full guide to designing content read our [Accessible Content Guide](h
 
 
 
-**Designing for users of Screen Readers** 
-
-<table>
-    <tr>
-        <th> Do </th>
-        <th> Don't </th>
-    </tr>
-    <tr>
-        <td>  describe images
-            and provide
-            transcripts
-            for video </td>
-        <td>  only show
-            information in an
-            image or video </td>
-      </tr>
-      <tr>
-        <td> follow a linear
-            logical layout  </td>
-        <td> spread content
-            all over a page  </td>
-      </tr>
-      <tr>
-        <td>  structure content
-            using HTML </td>
-        <td>  rely on text size
-            and placement
-            for structure </td>
-      </tr>
-      <tr>
-        <td> build for keyboard
-            use only  </td>
-        <td> force mouse or
-            screen use  </td>
-      </tr>
-      <tr>
-        <td>  write descriptive
-            links and headings (i.e Contact us) </td>
-        <td> write uninformative
-            links and headings (i.e Click Here)  </td>
-      </tr>
-</table>
-
-**Designing for uses with Low Vision**
-
-<table>
-    <tr>
-        <th> Do </th>
-        <th> Don't </th>
-    </tr>
-    <tr>
-        <td> use good colour
-            contrasts and a
-            readable font size  </td>
-        <td> use low colour
-            contrasts and small
-            font size  </td>
-      </tr>
-      <tr>
-        <td> publish all information
-            on web pages  </td>
-        <td> bury information
-            in downloads  </td>
-      </tr>
-      <tr>
-        <td> use a combination
-            of colour, shapes
-            and text  </td>
-        <td>  only use colour to
-            convey meanin </td>
-      </tr>
-      <tr>
-        <td> follow a linear,
-            logical layout  </td>
-        <td> spread content all
-            over a page  </td>
-      </tr>
-      <tr>
-        <td> put buttons and
-            notifications in
-            context  </td>
-        <td> separate actions
-            from their context  </td>
-      </tr>
-  
-</table>
 
 
 **Designing for users with physical or motor disabilities**
@@ -502,3 +416,92 @@ Lastly Hard of Hearing is a widely-accepted term to describe mild to moderate he
 * Make sure the student does not miss vital information. Write out any changes in meeting times, special assignments, additional readings or additional information. Allow extra time when referring to manuals or texts since the person with the hearing impairment must look at what has been written and then return his or her attention to the speaker.
 * Slow down the pace of communication slightly to facilitate understanding. Many lecturers talk too fast. Allow extra time for the student to ask or answer questions.
 * Repeat questions or statements made from the back of the room. Remember that students with hearing impairments are cut off from whatever happens outside their visual area.
+
+## Blind/Visually Impaired
+
+**Designing for users of Screen Readers** 
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td>  describe images
+            and provide
+            transcripts
+            for video </td>
+        <td>  only show
+            information in an
+            image or video </td>
+      </tr>
+      <tr>
+        <td> follow a linear
+            logical layout  </td>
+        <td> spread content
+            all over a page  </td>
+      </tr>
+      <tr>
+        <td>  structure content
+            using HTML </td>
+        <td>  rely on text size
+            and placement
+            for structure </td>
+      </tr>
+      <tr>
+        <td> build for keyboard
+            use only  </td>
+        <td> force mouse or
+            screen use  </td>
+      </tr>
+      <tr>
+        <td>  write descriptive
+            links and headings (i.e Contact us) </td>
+        <td> write uninformative
+            links and headings (i.e Click Here)  </td>
+      </tr>
+</table>
+
+**Designing for uses with Low Vision**
+
+<table>
+    <tr>
+        <th> Do </th>
+        <th> Don't </th>
+    </tr>
+    <tr>
+        <td> use good colour
+            contrasts and a
+            readable font size  </td>
+        <td> use low colour
+            contrasts and small
+            font size  </td>
+      </tr>
+      <tr>
+        <td> publish all information
+            on web pages  </td>
+        <td> bury information
+            in downloads  </td>
+      </tr>
+      <tr>
+        <td> use a combination
+            of colour, shapes
+            and text  </td>
+        <td>  only use colour to
+            convey meanin </td>
+      </tr>
+      <tr>
+        <td> follow a linear,
+            logical layout  </td>
+        <td> spread content all
+            over a page  </td>
+      </tr>
+      <tr>
+        <td> put buttons and
+            notifications in
+            context  </td>
+        <td> separate actions
+            from their context  </td>
+      </tr>
+  
+</table>
