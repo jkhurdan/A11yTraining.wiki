@@ -418,6 +418,14 @@ Lastly Hard of Hearing is a widely-accepted term to describe mild to moderate he
 * Repeat questions or statements made from the back of the room. Remember that students with hearing impairments are cut off from whatever happens outside their visual area.
 
 ## Blind/Visually Impaired
+The definition of visual impairment is “a decrease in the ability to see to a certain degree that causes problems not fixable by usual means, such as glasses.” Blindness is “the state of being unable to see due to injury, disease or genetic condition.”
+
+Many Blind/Visually Impaired individuals will use a software called a screen reader, which will allow them to interact with their computer, phone, or tablet using their keyboard or touch gestures. 
+
+**Language Use**
+The debate continues about “person-first” vs. “identity-first” language, and the correct terms to use to describe those who are differently abled. Some organizations and people prefer the terms “blind person” or “visually impaired person.” Others encourage the use of “person who is blind” or “person with visual impairment.” 
+
+Each person may have their own preferences, so be sure you are communicating with that individual to understand their specific needs/wishes. 
 
 **Designing for users who are blind or use a Screen Reader** 
 
@@ -505,3 +513,28 @@ Lastly Hard of Hearing is a widely-accepted term to describe mild to moderate he
       </tr>
   
 </table>
+
+
+**Key Points** 
+* Ensure all of your content is accessible prior to providing them. If needed work with your Office of Disability Services, who can help evaluate the accessibility of the tools and resources you are using
+* Control the lighting, and use natural light whenever possible. In some cases you may need to use lamps, which should be placed behind the student (on the same side as the stronger eye- for low vision students)
+* Offer enlarged print materials, and use SVGs over raster images (like .jpegs) on web content to allow images to scale appropriately
+* Use high contrast colors
+* Always state the name of who is speaking
+*  
+
+**Here are some suggestions:**
+* Identify yourself by name, don't assume that the student who is blind or low vision will recognize you by your voice even though you have met before.
+* Speak directly to a student who is blind, NOT through a companion or third party.
+* Call the student by name if you want his/her attention.
+* Verbally acknowledge the questions of a student who is blind, they cannot see a head shake or gesture.
+* Be specific and descriptive in directions and avoid the use of vague terms with unusable information, such as "over there," "here," "this," etc.
+* Don't worry about using phrases that refer to sight, e.g. “see you later,” these are commonly used expressions. Students with vision loss can still "see" what is meant by such expressions.
+* Describe and familiarize the student to the classroom, laboratory, equipment, supplies, materials, etc. Once a student is oriented, maintain a consistent classroom environment. Tell the student if a room they are familiar with has been rearranged.
+* Students who have had no vision since birth may also have difficulty understanding verbal descriptions of visual materials and abstract concepts. Consider the description, "This diagram of ancestral lineage looks like a tree." If one has never seen a tree, it may not be readily apparent that the structure of note has several lines of ancestry which can be traced back to one central family. However, students who lost their vision later in life may find it easier to understand such verbal descriptions. Using enhanced verbal descriptions in your class will benefit sighted students as well as those with visual challenges. In making comparisons or analogies, use familiar objects that don't depend on prior visual knowledge. Foods or objects found around the house are useful.
+* Do not pet or touch guide dogs when they are wearing their harness. Guide dogs are working animals “on duty”. It can be hazardous for the visually impaired person if the dog is distracted.
+* Provide handouts electronically in advance of the lecture.
+* Describe any material you are writing down. Talk through any images or diagrams. If you refer back to the written information, speak it again.
+* Spell out any new or difficult words or names.
+* If the lecture relies on a demonstration, verbally describe what you are doing with clear, concise language. If the demonstration includes equipment or models that the student cannot see, allow the student to tactilely explore these items either during or before the lecture.
+
