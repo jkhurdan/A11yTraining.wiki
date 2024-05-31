@@ -81,6 +81,7 @@ Whether presenting online or in-person its helpful to have something to follow a
 
 ### Style Guides based on disability type
 The following are do's and don't when [Designing for Accessibility](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts/posters_en-UK), as provided by UKhomeoffice. 
+
 **Designing for users on the autistim spectrum**
 <table>
     <tr>
@@ -160,7 +161,7 @@ The following are do's and don't when [Designing for Accessibility](https://gith
       </tr>
 </table>
 
-**Designing for uses with Low Vision **
+**Designing for uses with Low Vision**
 
 <table>
     <tr>
@@ -204,7 +205,7 @@ The following are do's and don't when [Designing for Accessibility](https://gith
   
 </table>
 
-**Designing for users with dyslexia **
+**Designing for users with dyslexia**
 
 <table>
     <tr>
@@ -257,7 +258,7 @@ The following are do's and don't when [Designing for Accessibility](https://gith
 
 </table>
 
-**Designing for users with physical or motor disabilities **
+**Designing for users with physical or motor disabilities**
 
 <table>
     <tr>
@@ -304,7 +305,7 @@ The following are do's and don't when [Designing for Accessibility](https://gith
       </tr>
 </table>
 
-**Designing for users who are d/Deaf or Hard of Hearing **
+**Designing for users who are d/Deaf or Hard of Hearing**
 
 <table>
     <tr>
@@ -353,7 +354,7 @@ The following are do's and don't when [Designing for Accessibility](https://gith
       </tr>
 </table>
 
-** Designing for users with anxiety**
+**Designing for users with anxiety**
 
 
 <table>
@@ -408,7 +409,7 @@ The following are do's and don't when [Designing for Accessibility](https://gith
 </table>
 
 # During the event
-### General Guidance
+## General Guidance
 Here are some helpful tips to remember when presenting:
 * Have Good Lighting
 * Speak Clearly
@@ -420,8 +421,9 @@ Here are some helpful tips to remember when presenting:
 * Include trigger warnings
 * Understand Assistive technology, and ensure it works before starting
 
-# Users with Cognitive Disabilities
+## Users with Cognitive Disabilities
 A Cognitive Disabilities "include conditions such as aphasia, autism, attention deficit, dyslexia, dyscalculia, and memory loss."
+
 Ways that this might impact an individual, includes but is not limited to:
 * Attention – the ability to focus and keep focused on the current task
 * Processing Speed – the rate at which the brain handles information
@@ -433,7 +435,7 @@ Ways that this might impact an individual, includes but is not limited to:
 
 ⠀
 Some common teaching strategies can include:
-* Provide an outline of what will be taught - highlight key concepts and provide opportunities to practise new skills and concepts.
+* Provide an outline of what will be taught - highlight key concepts and provide opportunities to practice new skills and concepts.
 * Provide reading lists well before the start of a course so that reading can begin early.
 * Consider tailoring reading lists and provide guidance to key texts. Allow work to be completed on an in-depth study of a few texts rather than a broad study of many.
 * Whenever you are introducing procedures or processes or giving directions, for example in a laboratory or computing exercise, ensure that stages or sequences are made clear and are explained in verbal as well as written form.
@@ -443,7 +445,7 @@ Some common teaching strategies can include:
 * Reinforce learning by using real-life examples and environments.
 * Present information in a range of formats – handouts, worksheets, overheads, videos – to meet a diversity of learning styles.
 * Use a variety of teaching methods so that students are not constrained by needing to acquire information by reading only. Where possible, present material diagrammatically - in lists, flow charts, concept maps etc.
-* Keep diagrams uncluttered and use colour wherever appropriate to distinguish and highlight.
+* Keep diagrams uncluttered and use color wherever appropriate to distinguish and highlight.
 * Ensure that lists of technical/professional jargon which students will need to learn are available early in the course.
 * Recording lectures will assist those students who have handwriting or coordination problems and those who write slowly as well as those who have a tendency to mishear or misquote.
 * Students will be more likely to follow correctly the sequence of material in a lecture if they are able to listen to the material more than once.
@@ -453,11 +455,12 @@ Some common teaching strategies can include:
 * It may be helpful for students with intellectual disability to have an individual orientation to laboratory equipment or computers to minimise anxiety.
 
 ⠀
-### d/Deaf and Hard of Hearing
+## d/Deaf and Hard of Hearing
 **Key Points** 
 * DO NOT use offense language, like referring to the d/Deaf or Hard of Hearing student as 'Hearing impaired'.
 
-⠀Here are some suggestions:
+**Here are some suggestions:**
+
 * Obtain the student’s attention before speaking. A tap on the shoulder, a wave or another visual signal is usually effective.
 * Clue the individual who is hearing impaired into the topic of discussion. Students who are deaf need to know what subject matter will be discussed in order to pick up words that help them follow the conversation. This is especially important to individuals who depend on oral communication.
 * Speak slowly and clearly; but do not yell, exaggerate, or over pronounce. Exaggeration and overemphasis of words distorts lip movements, making speech reading more difficult. Try to enunciate each word without force or tension. Short sentences are easier to understand than long ones.
