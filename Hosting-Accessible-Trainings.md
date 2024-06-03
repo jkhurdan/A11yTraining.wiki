@@ -3,8 +3,10 @@ The content in this e-book has been adapted from many sources. We've listed all 
 
 # Before your event
 Before you advertise your event, there are a couple of things you should check:
+
 Is your website/ advertisement accessible?
-The CDC estimated there are about 61 Million adults in the United States who live with a disability. Ensuring the content you are putting out is accessible, will ensure they are able to access the information about your event. Here are some resources for determining if they are accessible:
+
+The CDC estimated there are about 61 Million adults in the United States who live with a disability. Ensuring the content you are putting out is accessible, will ensure they are able to access the information about your event. Here are some free resources for determining if they are accessible:
 
  <table>
         <tr>
@@ -45,7 +47,7 @@ It may be tempting in an effort to make the most accessible event to want to arr
 
 On the other side of the coin, captioning can benefit everyone whether that be individuals where English is a second language, or the audience in the back of the room having difficulty following along.
 
-Whether you are conducting your training, you should consider using auto-captions as a baseline for open access. Not only is it your cheapest option, but will provide access to the most amount of people. It's important to note that Auto-captions are about 80% accurate, and should there be a d/Deaf or Hard of Hearing Individual, this may not be suitable as an accommodation (see above).
+Whether you are conducting your training in person or remote, you should consider using auto-captions as a baseline for open access. Not only is it your cheapest option, but will provide access to the most amount of people. It's important to note that Auto-captions are about 80% accurate, and should there be a d/Deaf or Hard of Hearing Individual, this may not be suitable as an accommodation (see above).
 
 Below are some options available for both in-person and remote settings (pending there hasn't been a formal request):
 <table>
@@ -76,7 +78,7 @@ See our [Style Guide](https://github.com/jkhurdan/A11yTraining/wiki/Accessible-C
 
 ### Handouts/Alternative Formats
 Whether presenting online or in-person its helpful to have something to follow along with. This could be an accessible version of your powerpoint, or an alternate document with the same information. It's important that if you are providing documents you are checking to make sure they are accessible. Below are a few options to help you do so:
-* [Microsoft Accessibility Checker](https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f) : If you building a syllabus, outline of your presentation, or handing out notes made from Word, its reccommended you use this tool to check that information first.
+* [Microsoft Accessibility Checker](https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f) : If you building a syllabus, outline of your presentation, or handing out notes made from Word, its recommended you use this tool to check that information first.
 * [PDF Validator](https://commonlook.com/accessibility-software/pdf-validator/): This will scan your PDF and identify any issues with accessibility it may have.
 
 ### Style Guides based on disability type
@@ -111,15 +113,15 @@ Ways that this might impact an individual, includes but is not limited to:
 * Language Processing – the ability to recognize letters and words and the ability to understand written or spoken language
 * Math Processing – the ability to recognize numbers and symbols and the ability to understand and calculate simple math
 
-**Designing for users on the autistim spectrum**
+**Designing for users on the autism spectrum**
 <table>
     <tr>
         <th> Do </th>
         <th> Don't </th>
     </tr>
       <tr>
-        <td> Use simple colours </td>
-        <td> use bright contrasting colours </td>
+        <td> Use simple colors </td>
+        <td> use bright contrasting colors </td>
       </tr>
       <tr>
         <td> write in plain language  </td>
@@ -224,7 +226,7 @@ Ways that this might impact an individual, includes but is not limited to:
         <td> leave users
             confused about
             next steps or
-            timeframes  </td>
+            time frames  </td>
       </tr>
       <tr>
         <td> make important
@@ -280,7 +282,7 @@ Ways that this might impact an individual, includes but is not limited to:
 * Wherever possible, ensure that key statements and instructions are repeated or highlighted in some way.
 * One-to-one tutoring in subjects may be important; this can include peer tutoring.
 * Students may benefit from having oral rather than written feedback on their written assignments.
-* It may be helpful for students with intellectual disability to have an individual orientation to laboratory equipment or computers to minimise anxiety.
+* It may be helpful for students with intellectual disability to have an individual orientation to laboratory equipment or computers to minimize anxiety.
 
 ⠀
 ## d/Deaf and Hard of Hearing
@@ -429,10 +431,10 @@ Each person may have their own preferences, so be sure you are communicating wit
         <th> Don't </th>
     </tr>
     <tr>
-        <td> use good colour
+        <td> use good color
             contrasts and a
             readable font size  </td>
-        <td> use low colour
+        <td> use low color
             contrasts and small
             font size  </td>
       </tr>
@@ -444,10 +446,10 @@ Each person may have their own preferences, so be sure you are communicating wit
       </tr>
       <tr>
         <td> use a combination
-            of colour, shapes
+            of color, shapes
             and text  </td>
-        <td>  only use colour to
-            convey meanin </td>
+        <td>  only use color to
+            convey meaningFFP </td>
       </tr>
       <tr>
         <td> follow a linear,
