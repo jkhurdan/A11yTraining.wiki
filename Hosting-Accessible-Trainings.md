@@ -501,6 +501,13 @@ Each person may have their own preferences, so be sure you are communicating wit
 # Physical/Motor 
 
 **Designing for users with physical or motor disabilities**
+Motor impairment is the partial or total loss of function of a body part, usually a limb or limbs.  This may result in muscle weakness, poor stamina, lack of muscle control, or total paralysis. Motor impairment is often evident in neurological conditions such a cerebral palsy, Parkinson’s disease, stroke and multiple sclerosis.
+
+**Key Points**
+* Often times these students may use assistive technology like eye-gaze, head-trackers, etc to control their computer. Be sure to work with ODS and the student to ensure all of your tools are accessible
+* Provide multiple means of communication, as some students may be more comfortable providing feedback written (via discussion boards, opposed to orally)
+* Provide handouts and other course materials a head of time to allow them review it with their technology
+
 
 <table>
     <tr>
