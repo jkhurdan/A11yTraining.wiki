@@ -1,6 +1,6 @@
-Welcome to the A11yTraining wiki!
-
 # Available Trainings
+If you require accommodations for any of the trainings below, please email jkhurdan@rutgers.edu after registering.
+
 ## How to use a Screen Reader- VoiceOver
 
 Remote | June 11  from 10:00 -11:00 a.m
