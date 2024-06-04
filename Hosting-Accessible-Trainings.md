@@ -113,6 +113,12 @@ Ways that this might impact an individual, includes but is not limited to:
 * Language Processing – the ability to recognize letters and words and the ability to understand written or spoken language
 * Math Processing – the ability to recognize numbers and symbols and the ability to understand and calculate simple math
 
+**Key Points** 
+* Provide as much structure and reference material as you can. This includes outlines of what will be taught, list of assignments with due dates, teaching materials (i.e PPTS) to help students follow along, etc.
+* Write in plain language, and use simple sentences/bullets
+* Have multiple forms of receiving information (i.e written, verbal, visual)
+* Repeat key statements or instructions  
+
 **Designing for users on the autism spectrum**
 <table>
     <tr>
@@ -257,12 +263,8 @@ Ways that this might impact an individual, includes but is not limited to:
 </table>
 
 
-**Key Points** 
-* Provide as much structure and reference material as you can. This includes outlines of what will be taught, list of assignments with due dates, teaching materials (i.e PPTS) to help students follow along, etc.
-* Write in plain language, and use simple sentences/bullets
-* Have multiple forms of receiving information (i.e written, verbal, visual)
-* Repeat key statements or instructions   
-⠀
+ 
+
 
 **Some common teaching strategies can include:**
 * Provide an outline of what will be taught - highlight key concepts and provide opportunities to practice new skills and concepts.
@@ -291,6 +293,14 @@ Deaf (uppercase D) is used to describe people who identify as culturally Deaf an
 When written as deaf (lowercase d) it refers to the physical condition of having hearing loss. People who identify as deaf with a lowercase ‘d’ don’t always have a strong connection to the Deaf community and don’t always use sign language. They may prefer to communicate with speech. 
 
 Lastly Hard of Hearing is a widely-accepted term to describe mild to moderate hearing loss. A person who is hard-of-hearing often does not use sign language as their first or preferred language. This may be due to them never having the opportunity to learn a sign language, or preferring not to.
+
+**Key Points** 
+* DO NOT use offense language, like referring to the d/Deaf or Hard of Hearing student as 'Hearing impaired'.
+* Speak to the individual (and look directly at the individual) and not to the interpreter
+* You can get their attention by tapping on their shoulder, waving your hand or other visual cue
+* Allow individuals an opportunity to read content you are presenting before you begin speaking
+*Repeat questions or statements made from students. 
+
 
 **Designing for users who are d/Deaf or Hard of Hearing**
 
@@ -341,12 +351,6 @@ Lastly Hard of Hearing is a widely-accepted term to describe mild to moderate he
       </tr>
 </table>
 
-**Key Points** 
-* DO NOT use offense language, like referring to the d/Deaf or Hard of Hearing student as 'Hearing impaired'.
-* Speak to the individual (and look directly at the individual) and not to the interpreter
-* You can get their attention by tapping on their shoulder, waving your hand or other visual cue
-* Allow individuals an opportunity to read content you are presenting before you begin speaking
-*Repeat questions or statements made from students. 
 
 **Here are some suggestions:**
 
@@ -379,6 +383,15 @@ Many Blind/Visually Impaired individuals will use a software called a screen rea
 The debate continues about “person-first” vs. “identity-first” language, and the correct terms to use to describe those who are differently abled. Some organizations and people prefer the terms “blind person” or “visually impaired person.” Others encourage the use of “person who is blind” or “person with visual impairment.” 
 
 Each person may have their own preferences, so be sure you are communicating with that individual to understand their specific needs/wishes. 
+
+
+**Key Points** 
+* Ensure all of your content is accessible prior to providing them. If needed work with your Office of Disability Services, who can help evaluate the accessibility of the tools and resources you are using
+* Control the lighting, and use natural light whenever possible. In some cases you may need to use lamps, which should be placed behind the student (on the same side as the stronger eye- for low vision students)
+* Offer enlarged print materials, and use SVGs over raster images (like .jpegs) on web content to allow images to scale appropriately
+* Use high contrast colors
+* Always state the name of who is speaking 
+
 
 **Designing for users who are blind or use a Screen Reader** 
 
@@ -468,12 +481,6 @@ Each person may have their own preferences, so be sure you are communicating wit
 </table>
 
 
-**Key Points** 
-* Ensure all of your content is accessible prior to providing them. If needed work with your Office of Disability Services, who can help evaluate the accessibility of the tools and resources you are using
-* Control the lighting, and use natural light whenever possible. In some cases you may need to use lamps, which should be placed behind the student (on the same side as the stronger eye- for low vision students)
-* Offer enlarged print materials, and use SVGs over raster images (like .jpegs) on web content to allow images to scale appropriately
-* Use high contrast colors
-* Always state the name of who is speaking 
 
 **Here are some suggestions:**
 * Identify yourself by name, don't assume that the student who is blind or low vision will recognize you by your voice even though you have met before.
