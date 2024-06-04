@@ -116,6 +116,47 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
 
 </tbody></table>
 
+<h4> VoiceOver </h4>
+<p> The following takes into account you using the Alt + Command key as your as your VO identifier. This is the default setting </p>
+<table>
+    <tbody><tr>
+        <th> Description </th>
+        <th> Command  </th>
+    </tr>
+    <tr> 
+        <td> Stop Speech </td>
+        <td> Control </td>
+    </tr>
+    <tr>
+        <td> Pause Speech </td>
+        <td> Control</td>
+    </tr>
+    <tr>
+        <td> Quit VoiceOVer </td>
+        <td> VO + F5 </td>
+    </tr>
+    <tr> 
+        <td> Read All</td>
+        <td> VO + A 
+            
+    </tr>
+    <tr>
+        <td> Read Next/Previous item/line </td>
+        <td> VO + Right/Left Arrow</td>
+    </tr>
+    <tr>
+        <td> Read next clickable item </td>
+        <td> Tab 
+            <br> Shift + Tab (Previous item)
+        </td>
+    </tr>
+    <tr>
+        <td> Activate button or link </td>
+        <td> Enter </td>
+    </tr>
+
+</tbody></table>
+
 <h2> Forms/Interactive Content </h2>
 <h4> NVDA </h4>
 <p> The following takes into account you using the Caps Lock key as your identifier. If you didn't select this option at the start-up screen, use Insert instead. </p>
@@ -160,6 +201,41 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
 
 </tbody></table>
 
+<h4> VoiceOver </h4>
+<p> The following takes into account you using the Alt + Command key as your as your VO identifier. This is the default setting </p>
+<table>
+    <tbody><tr>
+        <th> Description </th>
+        <th> Command  </th>
+    </tr>
+    <tr> 
+        <td> Navigation Checkboxes </td>
+        <td> VO + Down Arrow </td>
+    </tr>
+    <tr> 
+        <td> Select or Deselect Checkboxes </td>
+        <td> Space bar </td>
+    </tr>
+    <tr> 
+        <td> Navigate Radio Button (also Selects it) </td>
+        <td> VO + Down Arrow </td>
+    </tr>
+    <tr> 
+        <td> Select Radio button </td>
+        <td>  Because you can only select one option as you press your down arrow it will automatically select the next option. You can use the up/down arrows to select your answer, and then press tab to move to next question or submit option. </td>
+    </tr>
+    <tr> 
+        <td> Browses/select Options </td>
+        <td>  Down arrow <br> For single select, press tab after selection, for multi-select see below. </td>
+    </tr>
+    <tr> 
+        <td> Select multiple options </td>
+        <td>  Shift plus Up/Down arrow </td>
+    </tr>
+   
+
+</tbody></table>
+
 <h2> Level 2: Rotators </h2>
 
 
@@ -176,7 +252,18 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
         <td> Caps Lock + F7 <br> Insert + F7 </td>
     </tr>
 </tbody></table>
-
+<h4> VoiceOver </h4>
+<p> The following takes into account you using the Alt + Command key as your as your VO identifier. This is the default setting </p>
+<table>
+    <tbody><tr>
+        <th> Description </th>
+        <th> Command  </th>
+    </tr>
+    <tr> 
+        <td> Open Rotator </td>
+        <td> VO + U </td>
+    </tr>
+</tbody></table>
 
 <h2> Advanced Commands </h2>
 <h4> NVDA </h4>
