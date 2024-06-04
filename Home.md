@@ -1,5 +1,5 @@
 # Available Trainings
-If you require accommodations for any of the trainings below, please email jkhurdan@rutgers.edu after registering.
+If you require accommodations for any of the trainings below, please email jkhurdan@rutgers.edu.
 
 ## How to use a Screen Reader- VoiceOver
 
