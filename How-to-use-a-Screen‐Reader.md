@@ -137,8 +137,7 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
     </tr>
     <tr> 
         <td> Read All</td>
-        <td> VO + A 
-            
+        <td> VO + A </td>
     </tr>
     <tr>
         <td> Read Next/Previous item/line </td>
@@ -154,7 +153,6 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
         <td> Activate button or link </td>
         <td> Enter </td>
     </tr>
-
 </tbody></table>
 
 <h2> Forms/Interactive Content </h2>
@@ -232,8 +230,6 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
         <td> Select multiple options </td>
         <td>  Shift plus Up/Down arrow </td>
     </tr>
-   
-
 </tbody></table>
 
 <h2> Level 2: Rotators </h2>
@@ -252,8 +248,11 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
         <td> Caps Lock + F7 <br> Insert + F7 </td>
     </tr>
 </tbody></table>
+
 <h4> VoiceOver </h4>
+
 <p> The following takes into account you using the Alt + Command key as your as your VO identifier. This is the default setting </p>
+
 <table>
     <tbody><tr>
         <th> Description </th>
