@@ -358,13 +358,13 @@ Correctly read items should identify the element type (i.e Checkbox), and the st
 
 </tbody></table>
 
-<p> See 247 Documents full list of <a href="[https://247accessibledocuments.com/cheat-sheet-screen-reader-commands-for-jaws-nvda-pdf/](view-source:https://247accessibledocuments.com/cheat-sheet-screen-reader-commands-for-jaws-nvda-pdf/)"> PDF Commands </a></p>
+<p> See 247 Documents full list of [PDF Commands](https://247accessibledocuments.com/cheat-sheet-screen-reader-commands-for-jaws-nvda-pdf/)</p>
 
 <h3> Microsoft Applications</h3>
 <ul>
-    <li><a href="[https://support.microsoft.com/en-us/office/basic-tasks-using-a-screen-reader-with-word-3e47346a-7876-450e-bcbf-0a4fe6576981](view-source:https://support.microsoft.com/en-us/office/basic-tasks-using-a-screen-reader-with-word-3e47346a-7876-450e-bcbf-0a4fe6576981)"> Basic Tasks using a screen reader with Word </a></li>
-    <li><a href="[https://support.microsoft.com/en-us/office/use-a-screen-reader-to-work-with-slides-in-powerpoint-566c021b-7fe5-4f96-a0f7-eca68335f991](view-source:https://support.microsoft.com/en-us/office/use-a-screen-reader-to-work-with-slides-in-powerpoint-566c021b-7fe5-4f96-a0f7-eca68335f991)"> Basic Tasks using a screen reader with Power Point </a></li>
+    <li>[Basic Tasks using a screen reader with Word](https://support.microsoft.com/en-us/office/basic-tasks-using-a-screen-reader-with-word-3e47346a-7876-450e-bcbf-0a4fe6576981)
+    <li>[Basic Tasks using a screen reader with Power Point](https://support.microsoft.com/en-us/office/use-a-screen-reader-to-work-with-slides-in-powerpoint-566c021b-7fe5-4f96-a0f7-eca68335f991)">  </a></li>
 </ul>
 
 <h2> Where OCR Fails </h2>
-<p> In this example you will see the <a href="[https://youtu.be/-PhKsh1bqFE?si=84VWC1XfeVbqjLF-&amp;t=193](view-source:https://youtu.be/-PhKsh1bqFE?si=84VWC1XfeVbqjLF-&t=193)">difference between 3 types of PDFS</a>, in addition to where an OCR engine might fail to OCR an entire document </p>
+<p> In this example you will see the [difference between 3 types of PDFS](https://youtu.be/-PhKsh1bqFE?si=84VWC1XfeVbqjLF-&t=193), in addition to where an OCR engine might fail to OCR an entire document </p>
