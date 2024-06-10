@@ -72,6 +72,9 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
         <td> VoiceOver (Laptop/Desktop) </td>
         <td> Command + F5 </td>
     </tr>
+   <tr>
+        <td> VoiceOver Gesture Input (Track Commander) </td>
+        <td> VO + rotate two finger clockwise anywhere on the trackpad </td>
 </tbody></table>
 
 <h3> Using Basic Commands </h3>
@@ -152,6 +155,22 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
     <tr>
         <td> Activate button or link </td>
         <td> Enter </td>
+    </tr>
+    <tr>
+        <td> Mute (with track commander on)  </td>
+        <td> Three-finger double-tap  </td>
+    </tr>
+    <tr>
+        <td> Next/Previous item (track commander)  </td>
+        <td> Flick right/left  </td>
+    </tr>
+    <tr>
+        <td> Move Scrollbar (track commander)  </td>
+        <td> Three fingers up or down  </td>
+    </tr>
+    <tr>
+        <td> Read to the end (track commander)  </td>
+        <td> Two--finger flick down  </td>
     </tr>
 </tbody></table>
 
