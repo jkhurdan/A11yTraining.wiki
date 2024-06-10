@@ -175,6 +175,9 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
 </tbody></table>
 
 <h2> Forms/Interactive Content </h2>
+<p>
+Correctly read items should identify the element type (i.e Checkbox), and the state (i.e checkbox not checked). It should also read the label for the items in question. For example, "Cheese on Demand, checkbox, not checked".
+</p>
 <h4> NVDA </h4>
 <p> The following takes into account you using the Caps Lock key as your identifier. If you didn't select this option at the start-up screen, use Insert instead. </p>
 <table>
