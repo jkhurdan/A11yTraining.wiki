@@ -72,6 +72,9 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
         <td> VoiceOver (Laptop/Desktop) </td>
         <td> Command + F5 </td>
     </tr>
+   <tr>
+        <td> VoiceOver Gesture Input (Track Commander) </td>
+        <td> VO + rotate two finger clockwise anywhere on the trackpad </td>
 </tbody></table>
 
 <h3> Using Basic Commands </h3>
@@ -137,8 +140,7 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
     </tr>
     <tr> 
         <td> Read All</td>
-        <td> VO + A 
-            
+        <td> VO + A </td>
     </tr>
     <tr>
         <td> Read Next/Previous item/line </td>
@@ -154,10 +156,28 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
         <td> Activate button or link </td>
         <td> Enter </td>
     </tr>
-
+    <tr>
+        <td> Mute (with track commander on)  </td>
+        <td> Three-finger double-tap  </td>
+    </tr>
+    <tr>
+        <td> Next/Previous item (track commander)  </td>
+        <td> Flick right/left  </td>
+    </tr>
+    <tr>
+        <td> Move Scrollbar (track commander)  </td>
+        <td> Three fingers up or down  </td>
+    </tr>
+    <tr>
+        <td> Read to the end (track commander)  </td>
+        <td> Two--finger flick down  </td>
+    </tr>
 </tbody></table>
 
 <h2> Forms/Interactive Content </h2>
+<p>
+Correctly read items should identify the element type (i.e Checkbox), and the state (i.e checkbox not checked). It should also read the label for the items in question. For example, "Cheese on Demand, checkbox, not checked".
+</p>
 <h4> NVDA </h4>
 <p> The following takes into account you using the Caps Lock key as your identifier. If you didn't select this option at the start-up screen, use Insert instead. </p>
 <table>
@@ -232,8 +252,6 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
         <td> Select multiple options </td>
         <td>  Shift plus Up/Down arrow </td>
     </tr>
-   
-
 </tbody></table>
 
 <h2> Level 2: Rotators </h2>
@@ -252,8 +270,11 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
         <td> Caps Lock + F7 <br> Insert + F7 </td>
     </tr>
 </tbody></table>
+
 <h4> VoiceOver </h4>
+
 <p> The following takes into account you using the Alt + Command key as your as your VO identifier. This is the default setting </p>
+
 <table>
     <tbody><tr>
         <th> Description </th>
@@ -337,13 +358,13 @@ Note: Be sure to adjust your settings after installation to prevent it from laun
 
 </tbody></table>
 
-<p> See 247 Documents full list of <a href="[https://247accessibledocuments.com/cheat-sheet-screen-reader-commands-for-jaws-nvda-pdf/](view-source:https://247accessibledocuments.com/cheat-sheet-screen-reader-commands-for-jaws-nvda-pdf/)"> PDF Commands </a></p>
+See 247 Documents full list of [PDF Commands](https://247accessibledocuments.com/cheat-sheet-screen-reader-commands-for-jaws-nvda-pdf)
 
 <h3> Microsoft Applications</h3>
-<ul>
-    <li><a href="[https://support.microsoft.com/en-us/office/basic-tasks-using-a-screen-reader-with-word-3e47346a-7876-450e-bcbf-0a4fe6576981](view-source:https://support.microsoft.com/en-us/office/basic-tasks-using-a-screen-reader-with-word-3e47346a-7876-450e-bcbf-0a4fe6576981)"> Basic Tasks using a screen reader with Word </a></li>
-    <li><a href="[https://support.microsoft.com/en-us/office/use-a-screen-reader-to-work-with-slides-in-powerpoint-566c021b-7fe5-4f96-a0f7-eca68335f991](view-source:https://support.microsoft.com/en-us/office/use-a-screen-reader-to-work-with-slides-in-powerpoint-566c021b-7fe5-4f96-a0f7-eca68335f991)"> Basic Tasks using a screen reader with Power Point </a></li>
-</ul>
+
+* [Basic Tasks using a screen reader with Word](https://support.microsoft.com/en-us/office/basic-tasks-using-a-screen-reader-with-word-3e47346a-7876-450e-bcbf-0a4fe6576981) 
+* [Basic Tasks using a screen reader with Power Point](https://support.microsoft.com/en-us/office/use-a-screen-reader-to-work-with-slides-in-powerpoint-566c021b-7fe5-4f96-a0f7-eca68335f991)">  
 
 <h2> Where OCR Fails </h2>
-<p> In this example you will see the <a href="[https://youtu.be/-PhKsh1bqFE?si=84VWC1XfeVbqjLF-&amp;t=193](view-source:https://youtu.be/-PhKsh1bqFE?si=84VWC1XfeVbqjLF-&t=193)">difference between 3 types of PDFS</a>, in addition to where an OCR engine might fail to OCR an entire document </p>
+
+In this example you will see the [difference between 3 types of PDFS](https://youtu.be/-PhKsh1bqFE?si=84VWC1XfeVbqjLF-&t=193), in addition to where an OCR engine might fail to OCR an entire document 
