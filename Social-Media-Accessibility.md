@@ -6,6 +6,8 @@ Alternative text is a textual substitute for non-text content in web pages. See 
 * [Instagram Alt-Text instructions](https://help.instagram.com/503708446705527)
 * [Facebook Alt-Text instructions](https://www.facebook.com/help/android-app/214124458607871?paipv=0&eav=AfZ5SsjDKkcW5odCN9LN-_gzagY-H_E1enQbJdPN7NJkwpngWAe-g3Fu2geQ7HKv9rQ&_rdr)
 
+It is important to to note that Instagram stories do not provide a means of providing alt-text on images at this time. One alternative would be to provide an audio description of what is being shown on the screen.
+
 # Video Captioning
 ## Open Captioning verses Closed Captioning
 Captions are on-screen text descriptions that display a video's dialogue, identify speakers, and describe other relevant sounds that are otherwise inaccessible to people who are d/Deaf or hard of hearing. Captions are synchronized with the video image so that viewers have equivalent access to the content that is originally presented in sound, regardless of whether they receive that content via audio or text. Captions are either open or closed. 
@@ -33,9 +35,21 @@ https://riverside.fm/blog/how-to-add-captions-to-instagram-reels
 
 # General Accessibility
 ## Contrast
+The two most important rules about color contrast are:
+* Do not rely solely on color to convey meaning
+* Ensure that there is adequate contrast between foreground and background colors
 
+Color contrast ratio is defined as the ratio between the brightest color to that of the darkest color with the highest ratio being black to white. 
 
 ## Font Size
+The size of your text is just as important as the font being used in your content. According to WCAG 2.0 AA standards, text should be 12pt or larger. Keep in mind that size among fonts are not always equal and 12 pt. in one font may appear smaller than 12 pt. in a different font.
 
+For users with a visual impairment, reading disability, or learning disability, certain letters or combinations of letters can be confusing due to the lack of defining characteristics. Because of this, it is important to choose fonts that have strong and unique characters. Some recommendations are to use Sans Serif fonts such as Arial as letters can appear less crowded. Alternatives include Verdana, Tahoma, Century Gothis, Calibiri, and Open Sans.
 
 ## Photo Sensitivity (Flashing Lights)
+Some content with flashing, blinking, flickering or rapidly changing colors can cause seizures in susceptible individuals. The best practice is to avoid using any content that flashes, flickers or rapidly changes color, but if the content is necessary, make sure it adheres to the following rules:
+
+* It does not flash more than three times in one second.
+* It is below the general flash and red flash thresholds.
+
+Flash thresholds are different for each color; people are more affected by red flashes than any other color.
