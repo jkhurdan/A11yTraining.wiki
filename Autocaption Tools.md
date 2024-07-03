@@ -1,5 +1,4 @@
-# Auto-Captioning Tools
-Bellow are some of my favorite tools for auto captioning
+Bellow are some of my favorite tools for auto-captioning videos and conversations in real-time. It's important to note these tools are not designed for post-processing editing. It's also important to note that auto-captions are about 80% accurate.  
 
 * [Zip Captions](https://zipcaptions.app/) | Online -  Free 
  <br> This tools allows you to generate captions from any audio your computer is receiving. It allows you to stream those captions to audience members. </td>
@@ -18,3 +17,6 @@ Bellow are some of my favorite tools for auto captioning
 
 * [Windows Live Captions](https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-b52da59c-14b8-4031-aeeb-f6a47e6055df#bkmk_turnoncaptions) | Windows - Free
 <br> Provides real-time auto captioning for any video played on your windows device.
+
+* [Otter Ai](https://otter.ai/home) | Free- with paid upgrades
+<br> Provides a real-time transcript, while recording the audio. It allows you to go back and review the transcript. Otter provides speaker identification, post recording outlines/summaries, and an ability to collaborate with others.
