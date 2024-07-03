@@ -6,7 +6,7 @@ Alternative text is a textual substitute for non-text content in web pages. See 
 * [Instagram Alt-Text instructions](https://help.instagram.com/503708446705527)
 * [Facebook Alt-Text instructions](https://www.facebook.com/help/android-app/214124458607871?paipv=0&eav=AfZ5SsjDKkcW5odCN9LN-_gzagY-H_E1enQbJdPN7NJkwpngWAe-g3Fu2geQ7HKv9rQ&_rdr)
 
-It is important to to note that Instagram stories do not provide a means of providing alt-text on images at this time. One alternative would be to provide an audio description of what is being shown on the screen.
+It is important to note that Instagram stories do not provide a means of providing alt-text on images at this time. One alternative would be to provide an audio description of what is being shown on the screen.
 
 # Video Captioning
 ## Open Captioning verses Closed Captioning
