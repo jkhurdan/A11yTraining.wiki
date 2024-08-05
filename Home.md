@@ -35,6 +35,8 @@ This training will provide you with what you need to know when teaching a d/Deaf
 
 All participants will receive the recording of their training after the meeting, along with a checklist of items to help build a more inclusive course, whether in-person, hybrid, or remote.
 
+[Register for Inclusion Matters- October 15](https://rutgers.zoom.us/meeting/register/tJ0rce6pqjIuGtWT5vIA7kT2l-sHhZMExcct)
+[Register for Inclusion Matters- October 16](https://rutgers.zoom.us/meeting/register/tJAvd-2przMjGNBLXBDUfpV8uXEdiam10N2v)
  
 ## D/deaf and Hard of Hearing signs of identity & culture  (part 2)
 Remote |Multiple time slots available:
@@ -48,6 +50,8 @@ This training will provide you with knowledge of Deaf Culture and Identity. You 
 * “Audism”
 * History and development of the American Deaf Community & Deaf Culture
 
+[Register for Identity and Culture- November 19](https://rutgers.zoom.us/meeting/register/tJ0ucumtrzgpHNwtUrDq6KWva6F6lL3pjk1M)
+ [Register for Identity and Culture- November 20](https://rutgers.zoom.us/meeting/register/tJUrduyqqzIiGdSc2uJetCM0ahjoMg8VWZAr)
  
 ## D/deaf and Hard of Hearing facilitating classroom collaboration  (part 3)
 Remote |Multiple time slots available:
@@ -60,6 +64,9 @@ This training will provide you with knowledge of how to best support d/Deaf and 
 * Best teaching practices considering intersectional identities including Deaf, Deaf Blind, Deaf Disabled, and Hard of Hearing
 * Classroom focused tips and tricks
 * Discover how to use visual aids, captioning, and assistive listening devices to enhance learning.
+
+[Register for Classroom Collaboration- December 3](https://rutgers.zoom.us/meeting/register/tJMlf-qtqjktE9K_JYKr88Ck0zYImDRkQ75n)
+[Register for Classroom Collaboration- December 4](https://rutgers.zoom.us/meeting/register/tJUvd-GprzopGdWVI0fTrsHqGtdfq3WYZcK3)
 
 **The D/Deaf and Hard of Hearing trainings are part of the Classroom Inclusivity Training series, and will earn point in competency 2 towards their badge.
 
