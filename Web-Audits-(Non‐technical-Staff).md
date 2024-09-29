@@ -178,5 +178,46 @@ Transcripts refers to audio that is converted into written text, whereas caption
 
 In cases where people are interacting and there's things happening, then captioning is the better format.
 
+### Interactive Content
+
+**Keyboard traps**
+
+A keyboard trap is when you enter an area and are unable to exit with your keyboard only. For example if you enter into a widget, try to use your escape key to exit out of it. Another common example are pop up module boxes. Can you use your escape or tab keys to exit out.
+
+**Forms**
+Forms require manual testing. You can review our page on [How to use a screen reader](https://github.com/jkhurdan/A11yTraining/wiki/How-to-use-a-Screen%E2%80%90Reader). 
+
+## Web Design
+Most websites today are built using a Content Management tool like Drupal or WordPress. Many content creators then have access to what is called a WYSIWYG (what you see is what you get) editor. This looks similar to your word interface. 
+
+**Page builders**
+
+With WordPress, Drupal or other builders you are often given the option to use drag and drop items to edit the content 'on the page' itself. These areas are sometimes called cards, but in a nutshell its a precoded box you can drag onto the page. For example a 'meet the teams' box might include an area to upload a photo of staff, a place for their title, and a place for a short description. These elements in the box are all coded in the back end of the site. Sometimes for example the persons name, may be coded as a H3, which would then break the logical structure of the site. 
+
+In cases like this, you will have to work with your web developers to fix these issues.
+
+**Documents**
+
+The majority of documents on your site will most likely be PDFS. Below are some steps to take to address and filter out what truly needs to be a PDF vs what doesn't.
+* Duplicate PDFs?
+* Archived and unneeded?
+* Should it be a webpage?
+* Should it be a webform?
+* Did we convert this from another format? Did we need to?
+
+Process should be:
+1. Remove
+2. Reorganize
+3. Reformat
+
+Those left are those you keep as PDFs.
+
+For Microsoft files, we recommend using the Accessibility Checker
+
+## Third Party Content (Social Media)
+We recommend you visit our training on [Social Media Accessibility](https://github.com/jkhurdan/A11yTraining/wiki/Social-Media-Accessibility)
+
+## Next Steps
+
 
  
