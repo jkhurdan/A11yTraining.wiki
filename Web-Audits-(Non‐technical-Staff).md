@@ -219,5 +219,5 @@ We recommend you visit our training on [Social Media Accessibility](https://gith
 
 ## Next Steps
 
-
+Using automated tools and conducting manual checks, is an important part of doing web audits. If you are new, the next steps would be to learn how to use Web Aim Wave tool bar, and familiarize yourself with the first set of principles in WCAG.
  
