@@ -74,3 +74,31 @@ When you launch the plug in on the page, you will see 6 categories:
 </tr>
 </table>
 
+In addition there are 6 tabs you will above the top:
+<table>
+<tr>
+ <th> Summary </th>
+ <td> This is a summary screen of the number of issues in each category </td>
+</tr>
+<tr>
+ <th> Details </th>
+ <td> This is a break down of each issue, by category. You should be able to select and unselect each issue, to see only those in a category on the page. Greyed out icons indicate that they are hidden on the page. Click on any of the icons will take you to the item visually on the page. In addition, if you open the 'Code' window, it will take you to the spot in the code. </td>
+</tr>
+<tr>
+ <th> Reference </th>
+ <td> Each item will have an icon with the letter 'i' next to it. Clicking on it will take you to the reference tab, which will tell you why the issue matters, how to fix it, and a link to the Standards and Guidelines. </td>
+</tr>
+<tr>
+ <th> Order </th>
+ <td> This shows the reading of the page. This is order that a screen reader would read the page. </td>
+</tr>
+<tr>
+ <th> Structure </th>
+ <td> This is an overview of the site headings, and navigational menus </td>
+</tr>
+<tr>
+ <th> Contrast </th>
+ <td> This is a built in checker, that allows you select any foreground color and any background color on the page to test the color contrast ratio. </td>
+</tr>
+</table>
+
