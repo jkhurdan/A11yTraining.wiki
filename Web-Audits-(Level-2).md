@@ -109,7 +109,17 @@ In addition there are 6 tabs you will above the top:
 </table>
 
 ### Conducting an automated scan with WAVE
-We will follow the decision tree below on the top 5 pages on your site, based on the results of the WebAIM scan.
+We will follow the decision tree below on the top 5 pages on your site, based on the results of the WebAIM scan. For each of the categories we are going to ask:
+1. Is it a true issue?
+2. Can I fix it?
+
+For the false positives, you'll want to keep note of those somewhere, so you remember the next time you run an automated scan these can be ignored. We'll talk later why some issues might be false positives.
+
+All of the validated issues you encounter will then fall into one of two groups: 
+A. Those that you can fix yourself
+b. Those that require you to speak with your web developer
+
+In many cases, you may have issues that are apart of a template. These can include logos, or color choices. You may need to speak with your developer to have these fixed. Luckily in many cases, changing it one place translates to it being fixed on every page of your site. 
 
 ```mermaid
 ---
