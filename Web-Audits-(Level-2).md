@@ -8,7 +8,7 @@ We highly recommend that before you begin this document, you read the following 
 * [Introduction to Web Content Accessibility Guidelines (WCAG)](https://github.com/jkhurdan/A11yTraining/wiki/Web-Audits-(Non%E2%80%90technical-Staff)#web-content-accessibility-guidelines-wcag)
 
 ## Automated Testing
-**List of Tools:**
+Below are some tools we'll mention in this training, there are others out there and this does not constitute as a definitive list.
 <table>
 <tr>
  <th> Name </th>
@@ -29,6 +29,48 @@ We highly recommend that before you begin this document, you read the following 
 <tr>
  <td> <a href="https://it.rutgers.edu/digital-accessibility/deque/">Deque Axe Monitor</a> </td>
  <td> Online Scanning tool </td>
+</tr>
+</table>
+
+### Browser Extensions
+The first tool we are going to go over is the [WAVE toolbar](https://wave.webaim.org/), by WebAIM. We will be evaluating the following page: [https://renzogracieacademy.com/programs/](https://renzogracieacademy.com/programs/). It's important to note the errors mentioned here may have changed by the time you read this training, however the principles remain the same. You will need to install the plug in using the links above.
+
+When you launch the plug in on the page, you will see 6 categories:
+<table>
+<tr>
+ <th> Name </th>
+ <th> Type </th>
+ <th> Details </th>
+</tr>
+<tr> 
+ <td> Errors </td>
+ <td> Automated Review </td>
+ <td> These are items that a program could systematically determine were errors. This are often high severity items that should be fixed. </td>
+</tr>
+<tr> 
+ <td> Contrast Errors </td>
+ <td> Manual Review </td>
+ <td> These are items that the program determined that the foreground and background did not meet the contrast ratio. In many cases you may be given a false positive, as the program might read the initial page background opposed to the background of the individual layers that make up the website. These will need to be manually checked to determine if they in fact true contrast errors. </td>
+</tr>
+<tr> 
+ <td> Alerts </td>
+ <td> Manual Review</td>
+ <td> These are items that the program determined might be an issue, but is not able to determine if it is a true issue with out human intervention. In some cases these are things that someone can interact with, but it makes the site less usable for individuals with disabilities. </td>
+</tr>
+<tr> 
+ <td> Features </td>
+ <td> Manual Review </td>
+ <td> These are things that passed the automated test, and are features on the page. You should check these to make sure they are accurate. For example ensuring a form label corresponds to the actual form item </td>
+</tr>
+<tr> 
+ <td> Structural Elements </td>
+ <td> Visual Review </td>
+ <td> This includes headings, lists, navigational items, etc. These are positive features, but should be manually reviewed visually to ensure accuracy. </td>
+</tr>
+<tr> 
+ <td> ARIA </td>
+ <td> Ignore </td>
+ <td> In general, less is more when it comes to ARIA tags. For this training, we are going to ignore this category. </td>
 </tr>
 </table>
 
