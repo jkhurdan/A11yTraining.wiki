@@ -108,3 +108,5 @@ In addition there are 6 tabs you will above the top:
 </tr>
 </table>
 
+### Conducting an automated scan with WAVE
+
