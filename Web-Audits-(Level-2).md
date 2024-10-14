@@ -109,4 +109,26 @@ In addition there are 6 tabs you will above the top:
 </table>
 
 ### Conducting an automated scan with WAVE
+We will follow the decision tree below on the top 5 pages on your site, based on the results of the WebAIM scan.
 
+```mermaid
+---
+title: Automated Scan Decision Tree
+---
+flowchart TD
+    ID1{Valid Issue?}
+    ID2{Can I fix it?}
+    ID1-- Yes --- ID2
+    ID1-- No --- RI(Record Issue)
+    ID2 -- Yes --- ID3(Fix the issue)
+    ID2 -- No --- WD(Send to web Devs)
+    
+```
+
+#### Errors
+We are going to start with the home page of [Renzo Gracie Academy](https://renzogracieacademy.com/). We'll then run the WebAIM extension and it will list the issues, and visually place icons next to the issues on the page.
+
+The next thing we'll do is go to the Details tab, and uncheck all of the items other than Errors. 
+
+
+    
