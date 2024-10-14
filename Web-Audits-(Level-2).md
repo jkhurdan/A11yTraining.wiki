@@ -32,18 +32,18 @@ Below are some tools we'll mention in this training, there are others out there 
 </tr>
 </table>
 
-### Browser Extensions
+### Overview of WAVE by WebAIM
 The first tool we are going to go over is the [WAVE toolbar](https://wave.webaim.org/), by WebAIM. We will be evaluating the following page: [https://renzogracieacademy.com/programs/](https://renzogracieacademy.com/programs/). It's important to note the errors mentioned here may have changed by the time you read this training, however the principles remain the same. You will need to install the plug in using the links above.
 
 When you launch the plug in on the page, you will see 6 categories:
 <table>
 <tr>
- <th> Name </th>
+ <td> Name </td>
  <th> Type </th>
  <th> Details </th>
 </tr>
 <tr> 
- <td> Errors </td>
+ <th> Errors </th>
  <td> Automated Review </td>
  <td> These are items that a program could systematically determine were errors. This are often high severity items that should be fixed. </td>
 </tr>
