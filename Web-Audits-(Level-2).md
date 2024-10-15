@@ -261,4 +261,22 @@ In this case you'll see a few things:
 ### ARIA
 ARIA are tags that you can add to elements in your code to provide assistive technology additional information. It's best practice to use this only as needed. As this is more advanced we will ignore this section for now.
 
+## Using FAE Checker
+Whereas, WAVE divides the issues into Violations, Manual Checks and Passing elements (represented by Errors, Contrast Errors, Alerts, and Features)- FAE divides the information into content type:
+* Landmarks
+* Headings
+* Color/Content
+* Images
+* Links
+* Tables/Layout
+* Forms
+* ARIA Widgets
+* Audio/Video
+* Keyboard Support
+* Timing/Live Regions
+* Site Navigation
+
+Clicking on any of these issues will show you the items in that category that represent Violations, Warnings, Manual Checks and Passing the conformance standard.
+
+This tool is a little more advanced, 
     
