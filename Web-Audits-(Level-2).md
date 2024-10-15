@@ -135,7 +135,7 @@ flowchart TD
     
 ```
 
-#### Errors
+### Errors
 **1. Go to page and launch plugin**
 
 We are going to start with the home page of [Renzo Gracie Academy](https://renzogracieacademy.com/). We'll then run the WebAIM extension and it will list the issues, and visually place icons next to the issues on the page.
@@ -156,7 +156,7 @@ Next we'll go through the list of actual issues to determine which we can fix on
 
 The pictures of the instructors however, was content we likely created and as a result were things with-in our control to fix.
 
-#### Contrast Errors
+### Contrast Errors
 **1. Uncheck all issues but contrast errors**
 
 We'll start by cleaning up the page visually. Uncheck all errors category and check the Contrast Errors category so that only these icons appear on the page.
@@ -179,7 +179,7 @@ In this case we were able to visually discern all of the issues were true issues
 
 In some cases you may be able to fix these issues, in others it may be tied to a style sheet that you can't access on your own. For this you'll have to talk with your web developer. These issues will show up on all your pages, for example link colors. However, they are one line of code that can be changed that will fix the issue on all your pages.
 
-#### Alerts
+### Alerts
 **1. Check off only the Alerts**
 
 Let's go back to the Details pane (next to Summary) and check off only the Alerts so that those icons are the only ones that are shown.
@@ -203,7 +203,7 @@ When we examine this list, we found that the 9x Redundant Links were false posit
 
 As with before, there are issues that you can fix, like the small text or the suspicious link text (e.g click here). Then there are others you may require a web developer to assist with like the noscript element, or the unlabeled form control.
 
-####Structural Elements
+### Structural Elements
 We're going to skip Features and come back to that. We noticed that there were 2 skipped headings in issues and so we'll look to fix those now.
 
 **1. Check off only Structural Elements**
@@ -236,7 +236,7 @@ If a screen reader pulls up this list of Headings, it will appear these individu
 
 This may be due to how the site is coded, and you should speak with your web developer about this issue.
 
-#### Order
+### Order
 **1. Go to Order tab**
 
 Next as we are checking structure, we will check the order. Click on the order tab in the top pane (next to reference).
@@ -244,7 +244,7 @@ Next as we are checking structure, we will check the order. Click on the order t
 **2. Review reading order**
 On the screen and in the WAVE toolbar you'll see numbers with text next to them. This is the reading order that a screen reader will read the page. You can also view this on the page itself. Scroll through the page to check if the reading order is correct, and that the screen reader wont jump around the page.
 
-#### Features
+### Features
 **1. Check off only Features**
 
 We're going to return to the Details tab, and check off only Features now. 
@@ -258,7 +258,7 @@ In this case you'll see a few things:
 * 2 x Form label. In this case it looks like there is a label on the form element next to name and email, and WAVE is asking you to determine that the label text corresponds to the right form field.
 * 2 x Language. In this case they have coded the page as English - US, and it's asking you to verify this. 
 
-#### ARIA
+### ARIA
 ARIA are tags that you can add to elements in your code to provide assistive technology additional information. It's best practice to use this only as needed. As this is more advanced we will ignore this section for now.
 
     
