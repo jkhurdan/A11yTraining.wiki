@@ -278,5 +278,30 @@ Whereas, WAVE divides the issues into Violations, Manual Checks and Passing elem
 
 Clicking on any of these issues will show you the items in that category that represent Violations, Warnings, Manual Checks and Passing the conformance standard.
 
-This tool is a little more advanced, 
+This tool is a little more advanced, and written for people with a little more coding experience. For example 'h1 should be in main or banner landmark' refers to HTML5 structure tags, and that the h1 should rest in the <code> &lt;main&gt; </code> or <code> &lt;header&gt;</code> landmark tags.
+
+With this tool you can click on the item, and continue to drill down to the specific issue. It will highlight the item on the page so you can see the issue, as well as provide you written details about what the issue is.
+
+Like using WAVE, we'll follow the same process:
+1. Is it a valid issue?
+2. Is it something I can fix?
+
+### Exporting FAE
+In the tool, at the bottom right, you'll see an option to Export Data. This will allow you to export the results to a .csv file. Important to note, it will not give you the details of the results, just a summary of them. You will still need to run the tool to locate the issue on the page.
+
+## Repeat for your top 5 sites
+most websites have an analytics tool, which can tell you important information like the top visited sites, if they are visiting on mobile vs desktop, OS systems, etc. Google Analytics is a free tool if your website does not already have an analytics tools associated with it.
+
+For the site we are evaluating here were the top 5 pages:
+* ../about/what-is-brazilian-jiu-jitsu-bjj/
+* https://renzogracieacademy.com
+* ../renzo-gracie/midtown/calendar/
+* ../programs/brazilian-jiu-jitstu-bjj/
+* ../academies/
+
+You should run the WAVE toolbar, or other automated scanner of your choice on your top 5 sites as a starting point. 
+
+## Deque Axe-Monitor
+
+
     
