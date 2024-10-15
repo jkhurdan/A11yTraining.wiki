@@ -136,9 +136,129 @@ flowchart TD
 ```
 
 #### Errors
+**1. Go to page and launch plugin**
+
 We are going to start with the home page of [Renzo Gracie Academy](https://renzogracieacademy.com/). We'll then run the WebAIM extension and it will list the issues, and visually place icons next to the issues on the page.
+
+**2. Uncheck all other categories**
 
 The next thing we'll do is go to the Details tab, and uncheck all of the items other than Errors. 
 
+On the left hand pane you'll notice red icons, grouped by the type of error. In this case we have 2 types of errors: Linked Images missing alt text (7x), and Empty from Labels (5x). Important to note, icons that are greyed out indicate they are hidden on the page. This does not necessarily mean they can be ignored. In some cases, they are hidden because they are part of a show/hide menu or collapsible content. 
+
+**3. Review errors to determine validity**
+
+From here we'll need to review these errors and determine which are true errors and which are false positives. In this case, all of these are true errors. 
+
+**4. Divide into items you can fix, and those you need external help**
+
+Next we'll go through the list of actual issues to determine which we can fix on our end. In this case we found that the main logo was part of the template and required us to speak with our web dev. Additionally, the form labels were part of a feedback plug-in which allowed users to rate their user experience. As we don't own the code for that plug-in we needed to speak with the vendor to have those fixed.
+
+The pictures of the instructors however, was content we likely created and as a result were things with-in our control to fix.
+
+#### Contrast Errors
+**1. Uncheck all issues but contrast errors**
+
+We'll start by cleaning up the page visually. Uncheck all errors category and check the Contrast Errors category so that only these icons appear on the page.
+
+**2. Go to Contrast tab**
+
+From here, we'll click on the contrast tab on the top of the pane (next to structure). All of your issues (in this case there are 12 of them) will appear.
+
+**3. Validate issues**
+
+As before, we can click on the icon to take us to the issue on the page. As you do so you'll see the Foreground and Background colors change to correspond to that issue. 
+
+In some cases you may notice that the foreground and background colors do not match what you see visually. In these cases you want to manually check using the color picker. 
+
+Click on the Color picker for both Foreground and Background and the application will provide you a color dropper which will allow you pick any color on the screen. Sometimes depending on how the application runs, it evaluate the colors before the page is fully loaded. As a result you may get many false positives in this section.
+
+In this case we were able to visually discern all of the issues were true issues. We can use the Lightness meter, to slide the scale to find the Hex Value of either the foreground or background color that would meet standards.
+
+**4. Divide list and fix what you can**
+
+In some cases you may be able to fix these issues, in others it may be tied to a style sheet that you can't access on your own. For this you'll have to talk with your web developer. These issues will show up on all your pages, for example link colors. However, they are one line of code that can be changed that will fix the issue on all your pages.
+
+#### Alerts
+**1. Check off only the Alerts**
+
+Let's go back to the Details pane (next to Summary) and check off only the Alerts so that those icons are the only ones that are shown.
+
+In this example we see there are several Alerts:
+* 1 x Unlabeled form control
+* 2 x Skipped heading level
+* 1 x Suspicious Link text
+* 9 x Redundant link
+* 1 x Noscript eleement
+* 2 x Very small text
+* 3 x Redundant title text
+
+**2. Validate the issues**
+
+In this example we're going to ignore the heading levels for now. Immediately you'll find with the rest of the list there are things that you understand and those you don't. The issue you don't understand you can click the information icon to get more information on that detail. My recommendation would be to put those on a list to speak with your web developer about.
+
+When we examine this list, we found that the 9x Redundant Links were false positives. In this case the info icon told us that redundant link was adjacent links that go the same URL. In this case each of the links brought you to a different instructors page. So we'll make note of those items are false positives somewhere, so the next time we run this review we don't have recheck this item.
+
+**3. Divide list and fix the issues you can**
+
+As with before, there are issues that you can fix, like the small text or the suspicious link text (e.g click here). Then there are others you may require a web developer to assist with like the noscript element, or the unlabeled form control.
+
+####Structural Elements
+We're going to skip Features and come back to that. We noticed that there were 2 skipped headings in issues and so we'll look to fix those now.
+
+**1. Check off only Structural Elements**
+
+As before, the first step is to clean up the list so that we are only seeing the structural elements on the page.
+
+**2. Go to Structure tab**
+
+On the top pane you'll click on Structure (next to Contrast). This will show us how it will appear if a screen reader user pulls up a list of headings.
+
+**3. Find headings that should not be headings**
+
+The first thing we'll check for is for items that should not be headings. Think of headings as section titles in an outline. If the item would not have additional information under it, and it looks like they are only using a heading to provide styling to the text- then it probably shouldn't be a heading.
+
+In this case 'Classes are taught by renowned experts with decades of experience in martial arts' should not be heading, and needs to be fixed.
+
+**4. Find skipped headings**
+
+If you scroll down on the WAVE tool bar those heading alerts will still appear (even if you uncheck them in the details pane). We can review the order of headings to make sure that they are in a structural order. By this I mean that a H1 is followed by a H2. At no point should you skip heads, for example a H1 is followed be a H3. In this case it looks like you went from a H2 to a H4.
+
+WAVE picked up 2 of these errors, and we can see these are true errors. Be sure to visually check the others to ensure there aren't additional ones.
+
+In many cases these are things you can fix on your end by adjusting the heading level.
+
+**5. Compare the order of Headings**
+
+As you look at the screen, you may notice (as in this case) the order of headings don't match how they are visually displayed on the screen. So in this case the instructors (Mike Jaramillo, Robson Gracie Jr, Rafael 'Sapo' Natal, etc) are all listed as H3 under 'Our Partners' as a H2. Visually on the screen however, they appear under the H2: 'Instructors at RGA'.
+
+If a screen reader pulls up this list of Headings, it will appear these individuals are Partners If they read the page using their arrow keys it may read in the order it appears on the screen.
+
+This may be due to how the site is coded, and you should speak with your web developer about this issue.
+
+#### Order
+**1. Go to Order tab**
+
+Next as we are checking structure, we will check the order. Click on the order tab in the top pane (next to reference).
+
+**2. Review reading order**
+On the screen and in the WAVE toolbar you'll see numbers with text next to them. This is the reading order that a screen reader will read the page. You can also view this on the page itself. Scroll through the page to check if the reading order is correct, and that the screen reader wont jump around the page.
+
+#### Features
+**1. Check off only Features**
+
+We're going to return to the Details tab, and check off only Features now. 
+
+**2. Validate items**
+
+These aren't necessarily issues, these are items that WAVE identified as things that appear to be coded correctly but need to be manually validate. 
+
+In this case you'll see a few things:
+* 2 x Null or empty alt text. In this case, the coder identified this as decorative on the page, and WAVE is asking you to make the determination if it is actually decorative. The item in question, are images of the companies logo. Whether of not that is decorative is up to you to determine.
+* 2 x Form label. In this case it looks like there is a label on the form element next to name and email, and WAVE is asking you to determine that the label text corresponds to the right form field.
+* 2 x Language. In this case they have coded the page as English - US, and it's asking you to verify this. 
+
+#### ARIA
+ARIA are tags that you can add to elements in your code to provide assistive technology additional information. It's best practice to use this only as needed. As this is more advanced we will ignore this section for now.
 
     
