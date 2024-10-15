@@ -289,8 +289,8 @@ Like using WAVE, we'll follow the same process:
 ### Exporting FAE
 In the tool, at the bottom right, you'll see an option to Export Data. This will allow you to export the results to a .csv file. Important to note, it will not give you the details of the results, just a summary of them. You will still need to run the tool to locate the issue on the page.
 
-## Repeat for your top 5 sites
-most websites have an analytics tool, which can tell you important information like the top visited sites, if they are visiting on mobile vs desktop, OS systems, etc. Google Analytics is a free tool if your website does not already have an analytics tools associated with it.
+## Using Analytics 
+Most websites have an analytics tool, which can tell you important information like the top visited sites, if they are visiting on mobile vs desktop, OS systems, etc. Google Analytics is a free tool if your website does not already have an analytics tools associated with it.
 
 For the site we are evaluating here were the top 5 pages:
 * ../about/what-is-brazilian-jiu-jitsu-bjj/
@@ -302,6 +302,7 @@ For the site we are evaluating here were the top 5 pages:
 You should run the WAVE toolbar, or other automated scanner of your choice on your top 5 sites as a starting point. 
 
 ## Deque Axe-Monitor
+
 
 
     
