@@ -13,7 +13,7 @@ In addition we recommend you check out the following plugins for quick visual te
 * [Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
 
 
-## Automated Testing
+## Automated Testing Tools
 Below are some tools we'll mention in this training, there are others out there and this does not constitute as a definitive list.
 <table>
 <tr>
@@ -38,7 +38,7 @@ Below are some tools we'll mention in this training, there are others out there 
 </tr>
 </table>
 
-### Overview of WAVE by WebAIM
+## Testing with WAVE by WebAIM
 The first tool we are going to go over is the [WAVE toolbar](https://wave.webaim.org/), by WebAIM. We will be evaluating the following page: [https://renzogracieacademy.com/programs/](https://renzogracieacademy.com/programs/). It's important to note the errors mentioned here may have changed by the time you read this training, however the principles remain the same. You will need to install the plug in using the links above.
 
 When you launch the plug in on the page, you will see 6 categories:
