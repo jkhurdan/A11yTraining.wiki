@@ -40,5 +40,13 @@ Now that you have an Organization, you will need to set up a project. To do that
 From here you can select how often you want your site to be scanned, whether its daily, weekly, monthly, or yearly 
 
 
+## Downloading Issues
+1. After the site has finished running its scan, click the Issues button in the top menu
+2. click the check box to select all of the issues
+3. Under Action, select Export (Brief) and then apply
+
+This will export all of your issues as a csv.
+
+## Managing issues
 
 
