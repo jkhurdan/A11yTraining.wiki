@@ -48,5 +48,11 @@ From here you can select how often you want your site to be scanned, whether its
 This will export all of your issues as a csv.
 
 ## Managing issues
+1. Click on the Issues link in the top menu
+2. Select the Organization and Project in the drop down menu
+3. find the issue you are looking to address and click on the text in the description (not the element source)
+4. From here you can adjust the Severity and Status to reflex that this has been fixed or ignored. 
+
+The next time you run the scan these will not appear.
 
 
