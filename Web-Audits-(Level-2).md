@@ -302,6 +302,9 @@ For the site we are evaluating here were the top 5 pages:
 You should run the WAVE toolbar, or other automated scanner of your choice on your top 5 sites as a starting point. 
 
 ## Deque Axe-Monitor
+See our guide on [using Deque Axe Monitor](https://github.com/jkhurdan/A11yTraining/wiki/Using-Deque-Axe-Monitor)
+
+
 
 
 
