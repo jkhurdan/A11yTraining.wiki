@@ -68,7 +68,7 @@ To test this we are going to use the browsers zoom in function. Please zoom to 3
 
 ## Interactive Content
 
-** Keyboard traps**
+**Keyboard traps**
 
 A keyboard trap is when you enter an area and are unable to exit with your keyboard only. For example if you enter into a widget, try to use your escape key to exit out of it. Another common example are pop up module boxes. 
 * [ ] Can you use your escape or tab keys to exit out of a widget or pop up?
