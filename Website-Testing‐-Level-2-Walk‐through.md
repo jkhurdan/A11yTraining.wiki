@@ -126,6 +126,8 @@ The following takes into account you using the Caps Lock key as your identifier 
 6. Review the form to ensure the user can review the options they have selected before hitting submit
 
 ## Manual Testing for Low Vision
+1. Increase the webpage by 400% in your browser 
+
 
 ## Manual Testing for d/Deaf and Hard of Hearing
 
