@@ -125,4 +125,11 @@ The following takes into account you using the Caps Lock key as your identifier 
 5. Purposefully make mistakes in the form to ensure that the error messages are read correctly
 6. Review the form to ensure the user can review the options they have selected before hitting submit
 
+## Manual Testing for Low Vision
+
+## Manual Testing for d/Deaf and Hard of Hearing
+
+## Manual Testing for Cognitive disabilities
+
+## Not included in this testing
 
