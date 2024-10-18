@@ -126,10 +126,15 @@ The following takes into account you using the Caps Lock key as your identifier 
 6. Review the form to ensure the user can review the options they have selected before hitting submit
 
 ## Manual Testing for Low Vision
-1. Increase the webpage by 400% in your browser 
+1. Increase the webpage by 400% in your browser:
+* Is the menu still accessible?
+* Is all of the content still reable?
+* Did the text reflow correctly?
 
+2. Using WAVE, are there any contrast issues?
 
 ## Manual Testing for d/Deaf and Hard of Hearing
+1. Are there any Video/Audio content, and if so does it have correct captions?
 
 ## Manual Testing for Cognitive disabilities
 
