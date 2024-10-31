@@ -33,3 +33,29 @@ Incorporate accessibility up-front, and learn how to create accessible content a
 *    [Presentations](https://www.section508.gov/create/presentations/authoring-guides/)
 *    [Spreadsheets](https://www.section508.gov/create/spreadsheets/authoring-guides/)
 
+## Document Strategy
+### PDF Filter
+
+In order to be in compliance with the new DOJ ADA Title II regulations, we're recommending the following PDF Filter
+
+The PDF filter ask you to:
+* Remove
+* Reorganize
+* Reformat
+
+All those that remain are those that truly should be PDFs.
+![image](https://github.com/user-attachments/assets/c18fb88d-9773-4652-8f9d-bfdd1d6369fa)
+
+The strategy more specifically, is going through your documents and:
+1. Remove duplicate PDF files or unwanted files
+2. Archive PDFs no longer used
+3. Should this PDF be a webpage instead?
+4. Should this PDF be a webform instead>
+5. Did we convert this from another format? Did we need to?
+
+### MS Documents filter
+
+
+## Finding your PDFS
+
+## Outsourcing vs Remediation of PDFs
