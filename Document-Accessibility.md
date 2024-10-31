@@ -38,13 +38,19 @@ Incorporate accessibility up-front, and learn how to create accessible content a
 
 In order to be in compliance with the new DOJ ADA Title II regulations, we're recommending the following PDF Filter
 
+```mermaid
+flowchart LR
+        A(Remove) -->
+        B(Reorganize) --> C(Reformat) --> E(((Keep )))
+```
+
+
 The PDF filter ask you to:
 * Remove
 * Reorganize
 * Reformat
 
 All those that remain are those that truly should be PDFs.
-![image](https://github.com/user-attachments/assets/c18fb88d-9773-4652-8f9d-bfdd1d6369fa)
 
 The strategy more specifically, is going through your documents and:
 1. Remove duplicate PDF files or unwanted files
