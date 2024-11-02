@@ -56,11 +56,15 @@ The strategy more specifically, is going through your documents and:
 1. Remove duplicate PDF files or unwanted files
 2. Archive PDFs no longer used
 3. Should this PDF be a webpage instead?
-4. Should this PDF be a webform instead>
+4. Should this PDF be a web form instead?
 5. Did we convert this from another format? Did we need to?
 
 ### MS Documents filter
-
+```mermaid
+flowchart LR
+        A{{Remove and <br> Reorganize}} -->
+        B(Reorganize) --> C(Reformat) --> E(((Keep )))
+```
 
 ## Finding your PDFS
 
