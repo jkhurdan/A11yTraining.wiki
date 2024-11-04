@@ -48,15 +48,19 @@ The following is for members of the Rutgers community, that have access to Deque
 4. In the first field, **URL Contains**, type <code> .pdf </code> . This will search your site for pdf files. You can change this to any document type extension. To find all your PDFs ensure the severity is set to All Issues (to include even those that pass)
 5. Click Search
 6. In the results area, click the drop down and then Select All. 
+
 ![image](https://github.com/user-attachments/assets/ae0c1f06-2432-4aa1-bfa1-6daf884d7d40)
+
 7. Under Actions, click Export (Brief) and then Apply
 
 A CSV file will export to your computer. Open this file.
 
 8. Once you open the CSV file in excel, copy column- URL and paste it into a new sheet. You can click the plus icon on the bottom of the workbook to create a new sheet.
+
 ![image](https://github.com/user-attachments/assets/dc189e99-57b0-4774-a50d-e3cc8ff79dec)
 
 9. Select all of the items in Column A, then go to Data in your top ribbon and click on the icon for remove duplicates
+
 ![image](https://github.com/user-attachments/assets/9425fb42-12ca-41d6-be55-22dc13a6c9c9)
 
 This will narrow your list to just unique PDFS.
