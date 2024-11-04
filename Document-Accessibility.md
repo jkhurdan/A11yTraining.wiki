@@ -65,7 +65,10 @@ A CSV file will export to your computer. Open this file.
 
 This will narrow your list to just unique PDFS.
 
-
+### Site Clone Options
+Another way to find all your documents is to clone your site, this can be done by using tools like:
+* [HTTrack Website Copier](https://www.httrack.com/page/2/en/index.html)
+* [WebCopier for mac](https://download.cnet.com/webcopier/3000-2071_4-10786364.html)
 
 
 ### PDF/Document Filter
@@ -93,9 +96,14 @@ The strategy more specifically, is going through your documents and:
 4. Should this PDF be a web form instead?
 5. Did we convert this from another format? Did we need to?
 
-
-
-
+### Checking your PDFS/documents for issues
+There are several tools you can use to validate your Documents;
+* [PDF Validator](https://commonlook.com/accessibility-software/pdf-validator/) - Windows Only
+* [Grackle-GO](https://pdfa.org/co-ceo/)- web based
+* [Microsoft Accessibility Checker](#)
+* [Document Testing Guidelines]()
+* [Spreadsheet Testing Guideline]()
+* [Presentation Testing Guidelines]()
 
 
 ### Outsourcing vs Remediation of PDFs/Document
