@@ -97,13 +97,20 @@ The strategy more specifically, is going through your documents and:
 5. Did we convert this from another format? Did we need to?
 
 ### Checking your PDFS/documents for issues
-There are several tools you can use to validate your Documents;
+There are several tools you can use to validate your Documents
+
+PDFs:
 * [PDF Validator](https://commonlook.com/accessibility-software/pdf-validator/) - Windows Only
 * [Grackle-GO](https://pdfa.org/co-ceo/)- web based
-* [Microsoft Accessibility Checker](#)
-* [Document Testing Guidelines]()
-* [Spreadsheet Testing Guideline]()
-* [Presentation Testing Guidelines]()
+
+Microsoft Documents:
+* [Microsoft Accessibility Checker](https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f)
+* [Microsoft Word 2016 Basic Authoring and Testing Guide](https://assets.section508.gov/files/MS%20Word%202016%20Basic%20Authoring%20and%20Testing%20Guide-AED%20COP.docx) (MS Word, March 2019)
+* [Microsoft Word 2016 Printable Accessible Testing](https://assets.section508.gov/files/MSWord2016-Printable-Accessiblility-Checklist.docx) (MS Word, June 2019)
+* [Microsoft Excel 2016 Basic Authoring and Testing Guide](https://assets.section508.gov/files/MS%20Excel%202016%20Basic%20Authoring%20and%20Testing%20Guide-AED%20COP.docx) (MS Word, March 2019)
+* [Microsoft Excel 2016 Printable Accessible Testing Checklist](https://assets.section508.gov/files/MS%20Excel%202016%20Printable%20Accessibility%20Checklist-AED%20COP.doc) (MS Word, March 2019)
+* [Microsoft PowerPoint 2016 Authoring and Testing Guide](https://assets.section508.gov/files/MS%20PowerPoint%202016%20Basic%20Authoring%20and%20Testing%20Guide-AED%20COP.docx) (MS Word, March 2019)
+* [Microsoft PowerPoint 2016 Testing Checklist](https://assets.section508.gov/files/MS%20PowerPoint%202016%20Printable%20Accessibility%20Checklist-AED%20COP.docx) (MS Word, March 2019)
 
 
 ### Outsourcing vs Remediation of PDFs/Document
