@@ -355,7 +355,7 @@ Lastly Hard of Hearing is a widely-accepted term to describe mild to moderate he
 **Here are some suggestions:**
 
 * Obtain the student’s attention before speaking. A tap on the shoulder, a wave or another visual signal is usually effective.
-* Clue the individual who is hearing impaired into the topic of discussion. Students who are deaf need to know what subject matter will be discussed in order to pick up words that help them follow the conversation. This is especially important to individuals who depend on oral communication.
+* Clue the individual who is hard of hearing into the topic of discussion. Students who are deaf need to know what subject matter will be discussed in order to pick up words that help them follow the conversation. This is especially important to individuals who depend on oral communication.
 * Speak slowly and clearly; but do not yell, exaggerate, or over pronounce. Exaggeration and overemphasis of words distorts lip movements, making speech reading more difficult. Try to enunciate each word without force or tension. Short sentences are easier to understand than long ones.
 * Look directly at the student when speaking. Even a slight turn of your head can obscure their ability to see your lips.
 * Do not place anything in your mouth when speaking. Mustaches that obscure the lips, smoking, pencil chewing, and putting your hands in front of your face all make it difficult for students who are deaf to follow what is being said.
