@@ -1,5 +1,3 @@
-# How to Read PDFS with NVDA
-
 <details>
 <summary> Resource Links </summary>
 <p> 
@@ -14,6 +12,8 @@
 </details>
 
 ## Basic Relationship Structure
+<img width="1038" height="457" alt="image" src="https://github.com/user-attachments/assets/92a570fd-1d95-4ff6-b81a-dc9e539c3301" />
+
 
 ## Settings
 ### NVDA
